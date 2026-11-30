@@ -541,4 +541,70 @@ export const developmentLogEntries: DevelopmentLogEntry[] = [
     route: "/research/bny",
     visibility: "Public",
   },
+  {
+    id: "aws-cloud-infrastructure-lab-expansion",
+    date: "2026-11-29",
+    phase: "AWS Cloud Infrastructure Lab Expansion",
+    category: "Platform Expansion",
+    title: "Expanded CloudSpend into an AWS infrastructure lab",
+    summary:
+      "Extended Luna1 beyond a static portfolio site by beginning an AWS cloud environment for applied cloud infrastructure, FinOps, technology FP&A, and financial analytics.",
+    reason:
+      "CloudSpend is intended to connect infrastructure utilization with cost allocation, forecasting, operational context, and management decisions—not simply report total cloud spend.",
+    lessons: [
+      "Cost visibility becomes more useful when it is attached to a workload, owner, environment, and operational utilization context.",
+      "Potential savings require a clear path from identification through recommendation, approval, implementation, and realized measurement.",
+      "Infrastructure experimentation should remain isolated from the primary Luna1 Research website.",
+    ],
+    skills: [
+      "AWS infrastructure",
+      "FinOps",
+      "Technology FP&A",
+      "Cloud economics",
+      "Cost allocation",
+      "Infrastructure operations",
+      "Financial analysis",
+    ],
+    impact:
+      "Creates a practical, recruiter-visible path for demonstrating how infrastructure can be deployed, monitored, financially analyzed, and translated into a management decision.",
+    status: "In Progress",
+    overview: [
+      "The current expansion is structured around EC2, VPC, IAM, EBS, AWS Systems Manager, CloudWatch, and an isolated CloudSpend workload. It is being developed separately from the primary Luna1 Research website so experimentation does not disrupt the public platform.",
+      "The financial-data architecture is being prepared around S3-based datasets and SQL-oriented analysis, with Project, Application, Environment, and CostCenter tags intended to support workload-level allocation rather than account-level totals alone.",
+      "CloudSpend’s target analytical flow is Cloud Infrastructure → Operational Utilization → Cloud Cost → Financial Analysis → Management Decision.",
+    ],
+    milestones: [
+      "Began deployment planning for the CloudSpend workload in AWS.",
+      "Structured the lab around EC2, VPC, IAM, EBS, AWS Systems Manager, and CloudWatch.",
+      "Defined a Project, Application, Environment, and CostCenter tagging framework.",
+      "Prepared S3 as the intended landing layer for financial and billing datasets.",
+      "Outlined a FinOps lifecycle from identified savings through realized savings.",
+      "Preserved CloudSpend as a separate workload from the primary Luna1 Research website.",
+    ],
+    nextSteps: [
+      "Complete the first stable CloudSpend deployment.",
+      "Connect structured datasets through S3 and begin billing and cost-data ingestion.",
+      "Expand CloudWatch logging and infrastructure monitoring.",
+      "Build SQL-based cost-allocation, budget, forecast, and variance reporting.",
+      "Run an initial rightsizing experiment and distinguish projected from realized savings.",
+      "Convert reviewed infrastructure configuration into reusable Terraform templates.",
+      "Publish sanitized architecture evidence and deployment documentation only after verification.",
+    ],
+    featurePreview: [
+      { label: "CloudSpend workload", status: "Preview" },
+      { label: "AWS cost-allocation tags", status: "In Development" },
+      { label: "S3 financial data layer", status: "In Development" },
+      { label: "CloudWatch operations monitoring", status: "In Development" },
+      { label: "SQL cost analysis", status: "Planned" },
+      { label: "Budget and forecast reporting", status: "Planned" },
+      { label: "Rightsizing experiment", status: "Planned" },
+      { label: "Terraform templates", status: "Planned" },
+    ],
+    evolutionStatement:
+      "Luna1 is extending its research practice into a practical cloud-finance environment that links infrastructure, utilization, cost, financial analysis, and management decisions.",
+    disclosure:
+      "CloudSpend and the AWS Cloud Infrastructure Lab are educational portfolio projects. They do not expose cloud credentials, confidential billing data, or verified production savings.",
+    route: "/cloudspend",
+    visibility: "Public",
+  },
 ];

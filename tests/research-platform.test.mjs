@@ -118,6 +118,19 @@ test("BNY development entry records the source-aware thought-process case", () =
   assert.match(log, /The existing business must stand on its own/);
 });
 
+test("AWS Cloud Infrastructure Lab development entry keeps CloudSpend expansion scoped", () => {
+  const log = fs.readFileSync("src/lib/development-log.ts", "utf8");
+  assert.equal(
+    (log.match(/id: "aws-cloud-infrastructure-lab-expansion"/g) ?? []).length,
+    1,
+  );
+  assert.match(log, /date: "2026-11-29"/);
+  assert.match(log, /Expanded CloudSpend into an AWS infrastructure lab/);
+  assert.match(log, /Project, Application, Environment, and CostCenter/);
+  assert.match(log, /route: "\/cloudspend"/);
+  assert.match(log, /do not expose cloud credentials, confidential billing data/);
+});
+
 test("every research surface renders the approved disclosure", () => {
   const disclosure = fs.readFileSync("src/lib/research-content.ts", "utf8");
   assert.match(
