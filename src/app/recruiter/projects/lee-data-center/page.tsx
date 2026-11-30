@@ -9,7 +9,7 @@ import styles from '@/components/applied-finance/project.module.css';
 export const metadata:Metadata={title:`${leeTitle} | Luna1 Research`,description:'Listed-land acquisition and 10 MW development underwriting with site diligence, debt coverage, formula Excel and an investment committee memo.',alternates:{canonical:leeHref}};
 export default function LeePage(){return <article className={`${styles.page} ${styles.flagshipPage}`}>
 <Link href='/applied-projects'>← Applied Projects</Link>
-<header><div className={styles.brandHeading}><ProjectBrand/><span className={styles.meta}>Infrastructure investment case · 01</span></div><h1>Lee Data Center</h1><p className={styles.meta}>16000 Midlothian Turnpike · Virginia · Site case v2.0</p><p>Start with the land. Underwrite an advertised industrial parcel, test the development constraints, and connect acquisition cost to a hypothetical 10 MW data-center investment.</p><p className={styles.note}>{leeDisclosure}</p></header>
+<header><div className={styles.brandHeading}><ProjectBrand/><span className={styles.meta}>Infrastructure investment case · 01</span></div><h1>Project Genesis</h1><p className={styles.meta}>16000 Midlothian Turnpike · Virginia · Site case v2.0</p><p>Start with the land. Underwrite an advertised industrial parcel, test the development constraints, and connect acquisition cost to a hypothetical 10 MW data-center investment.</p><p className={styles.note}>{leeDisclosure}</p></header>
 <LeeSiteCase/>
 <LeeModel/>
 <LeeExpansionCase/>

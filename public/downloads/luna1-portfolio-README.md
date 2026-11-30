@@ -9,7 +9,7 @@ This portfolio connects NOC and data-center operating concepts to financial deci
 ## Review in five minutes
 
 1. **Luna1 CloudSpend:** change a provider filter, reconcile showback to selected spend, and inspect the CPU, memory and performance safeguards behind a VM rightsizing candidate. Open https://luna1research.com/cloudspend.
-2. **Lee Data Center:** raise electricity prices and inspect EBITDA, debt-service coverage and equity returns. Compare cloud, colocation and owned infrastructure separately. Download the formula-based Excel model and current 10 MW Power BI project from the project page.
+2. **Project Genesis:** raise electricity prices and inspect EBITDA, debt-service coverage and equity returns. Compare cloud, colocation and owned infrastructure separately. Download the formula-based Excel model and current 10 MW Power BI project from the project page.
 3. **WD-40 research:** review the separate SDSU CFA Institute Research Challenge profile, company-analysis workstream and publication status at https://luna1research.com/recruiter/research-challenge.
 
 ## CloudSpend architecture
@@ -27,7 +27,7 @@ CSV inputs are validated before replacing the active dataset. Analysis uses brow
 
 Source map: `src/lib/cloudspend/model.ts` contains calculations; `import.ts` contains validation; `demo.ts` supplies deterministic simulation; `src/components/cloudspend` contains the interactive interface. See `docs/cloudspend/README.md` for detailed definitions and `tests/cloudspend.test.mjs` for reconciliation and ingestion checks.
 
-## Lee Data Center architecture
+## Project Genesis architecture
 
 ```mermaid
 flowchart LR
@@ -59,7 +59,7 @@ Repository commands: `npm run lint`, `npm run type-check`, `npm test`, `npm run 
 
 CloudSpend has no tenant accounts, persistent storage, scheduled ingestion or automated infrastructure changes. Production extensions would require authenticated tenant boundaries, secure ingestion, monitoring and approval workflows.
 
-Lee is a hypothetical 10 MW site investment. Power BI data and JSON definitions are validated; native Desktop rendering, DAX execution and refresh remain unverified. The download is an editable PBIP/PBIR project, not a verified PBIX or hosted dashboard.
+Project Genesis is a hypothetical 10 MW site investment. Power BI data and JSON definitions are validated; native Desktop rendering, DAX execution and refresh remain unverified. The download is an editable PBIP/PBIR project, not a verified PBIX or hosted dashboard.
 
 WD-40 research is a separate company-analysis workstream. Consult its page for publication status; do not infer that a final team report or investment recommendation is complete.
 

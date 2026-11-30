@@ -9,7 +9,7 @@ const columns = Array.from({ length: 11 }, (_, i) => String.fromCharCode(66 + i)
 /** Formula construction is private: user text is never interpreted as an expression. */
 export function leeFormulaGrid(a: DevelopmentInput, d: LeeDebt, kind: 'annual' | 'returns') {
   const rows: Cell[][] = [
-    [`LUNA1 Research | Lee Data Center | ${kind === 'annual' ? 'Annual financial model' : 'Investment returns'} | USD`],
+    [`LUNA1 Research | Project Genesis | ${kind === 'annual' ? 'Annual financial model' : 'Investment returns'} | USD`],
     ['Illustrative site case. Each scenario is independent; inputs reflect the current browser model.'],
     [kind === 'annual' ? 'INPUT rows are phase operating snapshots or financing assumptions. FORMULA rows recalculate from those cells.' : 'INPUT cash flows and debt data are current-model snapshots. Return formulas recalculate from these supporting rows.'],
     ['Change rent, lease-up, power, construction timing or exit year on the website and export again; use the full XLSX for driver-level modeling.'],

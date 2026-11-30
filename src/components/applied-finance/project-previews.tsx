@@ -13,7 +13,7 @@ export function ProjectPreviews() {
     <article className={`${styles.preview} ${styles.featuredProject}`}>
       <span className={styles.meta}>Featured</span>
       <div><span className={styles.meta}>Infrastructure Finance · Financial Modeling · Power BI</span><h3>{leeTitle}</h3><p>A 10 MW site investment case anchored to an actively advertised industrial parcel in Virginia. Acquisition basis, site feasibility, debt coverage and investment returns connect to a formula-driven workbook and committee memo.</p><small>Interactive model ready · Power BI project available; Desktop validation pending</small></div>
-      <aside><Link href={leeHref}>Explore Lee Data Center →</Link></aside>
+      <aside><Link href={leeHref}>Explore Project Genesis →</Link></aside>
     </article>
     <article className={styles.preview}>
       <span className={styles.meta}>Equity research</span>

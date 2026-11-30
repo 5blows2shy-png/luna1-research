@@ -214,7 +214,7 @@ test('flagship inputs calculate, export and reject an invalid construction sched
 test('Lee listed-site model connects financing, sensitivities and Power BI',async({page,request})=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('/recruiter/projects/lee-data-center-houston');
- await expect(page.getByRole('heading',{level:1})).toHaveText('Lee Data Center');
+ await expect(page.getByRole('heading',{level:1})).toHaveText('Project Genesis');
  await expect(page.locator('article > header')).toContainText('16000 Midlothian Turnpike');
  await expect(page.getByText('Restructure before underwriting',{exact:true})).toBeVisible();
  await page.getByRole('button',{name:'Debt & equity',exact:true}).click();
@@ -243,14 +243,14 @@ test('Lee listed-site model connects financing, sensitivities and Power BI',asyn
 
 test('Applied Projects is adjacent to the resume and connects the listed site case',async({page})=>{
  await page.goto('/applied-projects');await expect(page.getByRole('heading',{name:'Applied Projects',exact:true})).toBeVisible();
- const leeCard=page.locator('article').filter({has:page.getByRole('heading',{level:3,name:'Lee Data Center — Site Investment Case',exact:true})}).last();
+ const leeCard=page.locator('article').filter({has:page.getByRole('heading',{level:3,name:'Project Genesis — Site Investment Case',exact:true})}).last();
  await expect(leeCard).not.toContainText('WD-40');
  await page.getByRole('link',{name:'Explore WD-40 research →',exact:true}).click();
  await expect(page).toHaveURL(/research-challenge$/);
- await expect(page.locator('main')).not.toContainText('Lee Data Center');
+ await expect(page.locator('main')).not.toContainText('Project Genesis');
  await page.getByRole('link',{name:'← Applied Projects',exact:true}).click();
  // Shared navigation source drives desktop and mobile menus.
- await page.getByRole('link',{name:'Explore Lee Data Center →',exact:true}).click();
+ await page.getByRole('link',{name:'Explore Project Genesis →',exact:true}).click();
  await expect(page).toHaveURL(/lee-data-center$/);
  if(await page.getByRole('button',{name:'Open navigation menu',exact:true}).isVisible()){
   await page.getByRole('button',{name:'Open navigation menu',exact:true}).click();

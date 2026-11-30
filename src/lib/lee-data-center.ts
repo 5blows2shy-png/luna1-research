@@ -1,6 +1,6 @@
 import { initialDevelopmentInput, calculateDevelopment, type DevelopmentInput } from './development-model.ts';
 import { irr, npv } from './applied-finance.ts';
-export const leeTitle = 'Lee Data Center — Site Investment Case';
+export const leeTitle = 'Project Genesis — Site Investment Case';
 export const leeHref = '/recruiter/projects/lee-data-center';
 export const leeDisclosure = 'Hypothetical development using a publicly listed Midlothian, Virginia parcel. Listing facts are broker-reported; no acquisition, entitlement or electric service is secured. All operating, construction and financing inputs are illustrative portfolio assumptions, not market quotes, lender terms, site feasibility findings or a real development proposal.';
 export type LeeDebt = { leverage: number; interestRate: number; feeRate: number; amortizationStart: number; term: number; repayment: 'equal-principal' | 'annuity'; covenant: number; equityDiscountRate: number };

@@ -1,6 +1,6 @@
 import { initialLeeProject, initialLeeDebt, leeExport } from './lee-data-center.ts';
 
-export const expansionTitle = 'Lee Data Center — 10 MW Site Investment Case';
+export const expansionTitle = 'Project Genesis — 10 MW Site Investment Case';
 export function initialExpansionProject() {
   const project = initialLeeProject();
   project.phases = project.phases.map(phase => ({ ...phase, mw: 5 }));

@@ -8,7 +8,7 @@ test('Lee formula downloads include current inputs and keep data exports separat
   for (const kind of ['annual', 'returns']) {
     const [download] = await Promise.all([
       page.waitForEvent('download'),
-      page.getByRole('button', { name: `Download ${kind} CSV with formulas`, exact: true }).click(),
+      page.getByRole('button', { name: `Download ${kind} CSV`, exact: true }).click(),
     ]);
     expect(download.suggestedFilename()).toBe(`lee-data-center-${kind}-formulas.csv`);
     const csv = await readFile((await download.path())!, 'utf8');
