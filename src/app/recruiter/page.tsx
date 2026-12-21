@@ -6,6 +6,7 @@ import { Luna1ResearchOverview } from "@/components/luna1-research-overview";
 import { SectionDisclosure } from "@/components/section-disclosure";
 import styles from "./page.module.css";
 import { ProjectPreviews } from "@/components/applied-finance/project-previews";
+import { PortfolioProjectDirectory } from "@/components/applied-finance/portfolio-project-directory";
 import { financeProjects, projectHref } from "@/data/applied-finance-projects";
 import { challengeProfile } from "@/data/research-challenge";
 
@@ -232,6 +233,7 @@ export default function RecruiterView() {
 
     <ProfessionalCasePreviews />
     <ProjectPreviews />
+    <PortfolioProjectDirectory />
 
     <SectionDisclosure id="selected-work" number="04" title="Selected work">
       <SectionHeading eyebrow="Evidence, not claims" title="How I analyze, model, research, and improve financial workflows." copy="Completed work links directly to evidence. Developing work is labeled before publication." />
