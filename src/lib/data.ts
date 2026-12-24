@@ -2,10 +2,9 @@ export type NavigationItem = { label: string; href: string };
 export const navigationItems: NavigationItem[] = [
   { label: "Home", href: "/" },
   { label: "Equity Research", href: "/research" },
-  { label: "Portfolio Lab", href: "/portfolio" },
   { label: "Development Log", href: "/development-log" },
-  { label: "Professional Resume", href: "/recruiter" },
-  { label: "Applied Projects", href: "/applied-projects" },
+  { label: "Professional Profile", href: "/recruiter" },
+  { label: "Projects", href: "/applied-projects" },
 ];
 
 export type ResearchReport = {

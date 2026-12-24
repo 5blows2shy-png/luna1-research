@@ -1,4 +1,11 @@
 /* Luna1 quiet-luxury design system */
+/* The home page uses a restrained editorial masthead; research and tools
+   retain their existing layouts and remain accessible through their routes. */
+.luxury-hero.classic-home-hero{display:block;min-height:0;max-width:var(--content);padding-block:90px 76px!important}
+.classic-home-hero .hero-copy{max-width:850px}
+.classic-home-hero h1{font-size:clamp(42px,5vw,68px);line-height:1.08}
+.classic-home-hero .hero-proof{margin-top:32px}
+.classic-home-hero .prism-signature{height:300px;max-width:680px;margin-top:42px;box-shadow:none}
 /* Recruiter section disclosures. */
 .section-disclosure{scroll-margin-top:112px;border-top:1px solid var(--border-primary)}.section-disclosure-trigger{display:flex;width:100%;align-items:center;justify-content:space-between;gap:24px;padding:20px 8px;border:0;background:transparent;color:var(--text-primary);cursor:pointer;text-align:left}.section-disclosure-trigger:hover,.section-disclosure-trigger:focus-visible{color:var(--accent-blue-hover)}.section-disclosure-label{font:650 .72rem var(--font-mono);letter-spacing:.11em;text-transform:uppercase}.section-disclosure-label b{margin-right:12px;color:var(--accent-orange)}.section-disclosure-icon{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--border-primary);border-radius:50%;color:var(--accent-blue-hover);font:400 1.1rem/1 var(--font-sans);transition:transform .35s ease,background .2s ease}.section-disclosure-trigger:hover .section-disclosure-icon,.section-disclosure-trigger:focus-visible .section-disclosure-icon{background:var(--bg-elevated)}.section-disclosure.is-open .section-disclosure-icon{transform:rotate(45deg)}.section-disclosure-grid{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.22,1,.36,1)}.section-disclosure.is-open .section-disclosure-grid{grid-template-rows:1fr}.section-disclosure-panel{min-height:0;overflow:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s ease,transform .4s ease,padding .5s ease}.section-disclosure.is-open .section-disclosure-panel{padding:8px 0 72px;opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.section-disclosure-grid,.section-disclosure-panel,.section-disclosure-icon{transition:none}}
