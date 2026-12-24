@@ -145,7 +145,7 @@ test("desktop and mobile navigation expose only the permanent product scope", as
   for (const label of [
     "Home",
     "Equity Research",
-    "Portfolio Lab",
+    "Projects",
     "Professional Profile",
     "Development Log",
   ])
@@ -299,7 +299,7 @@ test("Portfolio exposes the required sections", async ({ page }, testInfo) => {
   for (const label of [
     "Overview",
     "Watchlist",
-    "Long-Term Compounders",
+    "Long-Term Holdings",
     "Mistake Journal",
   ])
     await expect(
@@ -309,7 +309,7 @@ test("Portfolio exposes the required sections", async ({ page }, testInfo) => {
     page.getByRole("tab", { name: "Active Positions", exact: true }),
   ).toHaveCount(0);
   await activate(
-    page.getByRole("tab", { name: "Long-Term Compounders" }),
+    page.getByRole("tab", { name: "Long-Term Holdings" }),
     testInfo.project.name,
   );
   await expect(
@@ -388,7 +388,7 @@ test("Portfolio table headers do not cover the first data row", async ({
 
   for (const tab of [
     "Watchlist",
-    "Long-Term Compounders",
+    "Long-Term Holdings",
     "Mistake Journal",
   ]) {
     await activate(
@@ -504,7 +504,7 @@ test("portfolio sections share one quote request and reusable displays", async (
   await page.goto("/portfolio");
   await activate(page.getByRole("tab", { name: "Watchlist" }), testInfo.project.name);
   await expect(quoteRow("GLW").getByText("Previous Close")).toBeVisible();
-  await activate(page.getByRole("tab", { name: "Long-Term Compounders" }), testInfo.project.name);
+  await activate(page.getByRole("tab", { name: "Long-Term Holdings" }), testInfo.project.name);
   for (const symbol of ["AAPL", "COST", "VOO"]) await expect(quoteRow(symbol).getByText("Previous Close")).toBeVisible();
   expect(portfolioRequests).toBe(1);
 });

@@ -450,16 +450,15 @@ test("quiet-luxury tokens and permanent navigation are centralized", () => {
   for (const label of [
     "Home",
     "Equity Research",
-    "Portfolio Lab",
-    "Professional Resume",
-    "Applied Projects",
+    "Professional Profile",
+    "Projects",
     "Development Log",
   ])
     assert.ok(
       data.includes(`label: "${label}"`),
       `missing navigation item: ${label}`,
     );
-  assert.match(data, /label: "Professional Resume"[^\n]*\n\s*\{ label: "Applied Projects"/);
+  assert.match(data, /label: "Professional Profile"[^\n]*\n\s*\{ label: "Projects"/);
   for (const retired of [
     "Global Finance",
     "Valuation Lab",

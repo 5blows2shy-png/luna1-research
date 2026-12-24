@@ -25,7 +25,7 @@ const researchPathways = [
 export default function Home() {
   return (
     <>
-      <section className="luxury-hero">
+      <section className="luxury-hero classic-home-hero">
         <div className="hero-copy">
           <span className="eyebrow">
             Independent Investment Research · Shy Lee

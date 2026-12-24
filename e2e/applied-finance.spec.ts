@@ -144,7 +144,7 @@ test("eight-screen recruiting mode shares the selected scenario and preserves ed
 
 test("flagship and Research Challenge are additive, honest and responsive", async ({ page, request }) => {
   await page.goto('/recruiter');
-  await expect(page.locator('a[href="/recruiter/projects/lee-data-center-houston"]').first()).toBeVisible();
+  await expect(page.locator('a[href="/recruiter/projects/lee-data-center"]').first()).toBeVisible();
   await page.goto('/recruiter/research-challenge');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('CFA Institute Research Challenge');
   await expect(page.locator('#company-research')).toContainText('WD-40 Company · NASDAQ: WDFC');
@@ -236,13 +236,14 @@ test('Lee listed-site model connects financing, sensitivities and Power BI',asyn
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.screenshot({path:`/tmp/lee-${test.info().project.name}.png`,fullPage:true});
  await page.getByRole('button',{name:'Debt & equity',exact:true}).click();
+ await page.getByText('Values-only exports for Power BI and data imports', { exact: true }).click();
  const pending=page.waitForEvent('download');await page.getByRole('button',{name:'Download model JSON',exact:true}).click();
  const {readFile}=await import('node:fs/promises');const data=JSON.parse(await readFile((await(await pending).path())!,'utf8'));expect(data.annual).toHaveLength(33);expect(data.returns[0].Debt_Commitment).toBe(65471400);
  await page.getByLabel('Annual debt interest (%)',{exact:true}).fill('');await expect(page.getByRole('alert').filter({hasText:'Outputs withheld'})).toBeVisible();expect(errors).toEqual([]);
 });
 
 test('Applied Projects is adjacent to the resume and connects the listed site case',async({page})=>{
- await page.goto('/applied-projects');await expect(page.getByRole('heading',{name:'Applied Projects',exact:true})).toBeVisible();
+ await page.goto('/applied-projects');await expect(page.getByRole('heading',{name:'Projects',exact:true})).toBeVisible();
  const leeCard=page.locator('article').filter({has:page.getByRole('heading',{level:3,name:'Project Genesis — Site Investment Case',exact:true})}).last();
  await expect(leeCard).not.toContainText('WD-40');
  await page.getByRole('link',{name:'Explore WD-40 research →',exact:true}).click();
