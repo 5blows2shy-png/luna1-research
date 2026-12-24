@@ -18,6 +18,9 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      { source: "/setora/about", destination: "/research/capital-flows", permanent: true },
+      { source: "/setora/research", destination: "/research/capital-flows/updates", permanent: true },
+      { source: "/setora/:path*", destination: "/research/capital-flows/:path*", permanent: true },
       {
         source: "/mistake-journal",
         destination: "/portfolio/mistake-journal",

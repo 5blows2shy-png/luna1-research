@@ -446,7 +446,7 @@ export const developmentLogEntries: DevelopmentLogEntry[] = [
       "SETORA extends Luna1's research practice into a structured view of the capital chains, operating dependencies, and source-backed events that shape investment questions.",
     disclosure:
       "SETORA Alpha is an educational research and product-development project. It is not investment advice, a real-time market-data service, or a recommendation engine.",
-    route: "/setora",
+    route: "/research/capital-flows",
     visibility: "Public",
   },
   {

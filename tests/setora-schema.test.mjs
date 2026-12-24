@@ -27,12 +27,12 @@ test("SETORA architecture limits Alpha and preserves the human approval gate", (
   assert.match(architecture, /Last-Event-ID/);
 });
 
-test("SETORA product remains independent from legacy research coverage", () => {
+test("Capital Flows retains its dedicated company coverage", () => {
   const setoraFiles = [
-    "src/app/setora/page.tsx",
-    "src/app/setora/companies/page.tsx",
-    "src/app/setora/themes/page.tsx",
-    "src/app/setora/research/page.tsx",
+    "src/app/research/capital-flows/page.tsx",
+    "src/app/research/capital-flows/companies/page.tsx",
+    "src/app/research/capital-flows/themes/page.tsx",
+    "src/app/research/capital-flows/updates/page.tsx",
     "src/components/setora-map.tsx",
     "src/data/setora-alpha.ts",
   ].map((path) => fs.readFileSync(path, "utf8")).join("\n");

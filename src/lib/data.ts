@@ -1,7 +1,6 @@
 export type NavigationItem = { label: string; href: string };
 export const navigationItems: NavigationItem[] = [
   { label: "Home", href: "/" },
-  { label: "SETORA", href: "/setora" },
   { label: "Equity Research", href: "/research" },
   { label: "Global Finance", href: "/global-finance" },
   { label: "Portfolio Lab", href: "/portfolio" },
