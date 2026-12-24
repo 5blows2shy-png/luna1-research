@@ -1,7 +1,533 @@
 {
-  "lastCheckedAt": "2026-10-04T20:38:30.540Z",
-  "coverageNote": "October 4 Pacific partial review: read Tesla's October 2 8-K and furnished earnings exhibit and Equinix's corrected September 2 atNorth completion release (historical backfill). Reviewed Teradyne's release index; inspected ABB investor and Waymo blog pages and searched Equinix and TSMC issuer sources. NVIDIA's requested release index was inaccessible; an alternate page yielded no usable release list. Zoox's journal returned navigation only. No new authorized earnings transcripts were verified. Most issuers and parent disclosures and the full 10-K/10-Q/8-K/20-F/6-K universe remain unchecked; this is not a comprehensive daily scan. Absence of an update is not evidence of no disclosure.",
+  "lastCheckedAt": "2026-12-24T01:36:32.065Z",
+  "coverageNote": "Limited December 24 UTC search pass: targeted Teradyne robotics, NVIDIA SEC and Hesai issuer searches yielded no newly verified qualifying disclosure. Results included previously covered Teradyne earnings and unrelated structured-product filings referencing NVIDIA; these were not added. This is not an exhaustive EDGAR or issuer review. The previously inaccessible December 21 Hesai PDF remains unreviewed and was not retested. Full universe, foreign/private parent disclosures and transcripts remain incomplete. Historical records, firstSeenAt and issuerCoverage dates preserved; no events approved or supplier relationships changed.",
   "items": [
+    {
+      "segment": "data-centers",
+      "company": "Oracle",
+      "publishedDate": "2026-12-14",
+      "firstSeenAt": "2026-12-21T14:58:07.084Z",
+      "sourceType": "Issuer earnings release",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "sourceTitle": "Oracle fiscal Q2 2027 results, December 14, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://investor.oracle.com/",
+      "id": "orcl-fy27-q2-20261214",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Oracle reports cloud growth and accelerated capital spending",
+      "fact": "Oracle reported Q2 revenue of $22.1 billion and cloud infrastructure revenue of $10.0 billion, up 146% year over year. Operating cash flow was $6.4 billion and free cash flow was negative $24.4 billion. Oracle reaffirmed fiscal 2027 capital expenditure guidance of $90–95 billion, with approximately $70 billion of net cash outlay.",
+      "interpretation": "Earlier capacity delivery shifted spending timing; reaffirmed guidance is not a new spending increase. Cloud infrastructure revenue is not exclusively AI revenue."
+    },
+    {
+      "segment": "data-centers",
+      "company": "Oracle",
+      "publishedDate": "2026-12-14",
+      "firstSeenAt": "2026-12-21T14:58:07.084Z",
+      "sourceType": "Issuer earnings release",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion/default.aspx",
+      "sourceTitle": "Oracle fiscal Q2 2027 results, December 14, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://investor.oracle.com/",
+      "id": "orcl-abilene-completion-20261214",
+      "eventType": "FACILITY_EXPANSION",
+      "status": "candidate",
+      "title": "Oracle reports completion of Abilene AI data-center campus",
+      "fact": "Oracle announced completion of its gigawatt-scale AI data-center campus in Abilene, Texas, ahead of schedule.",
+      "interpretation": "Issuer-reported completion, not a future announcement. Candidate pending human review; this does not verify utilization or allocate revenue to suppliers."
+    },
+    {
+      "segment": "data-centers",
+      "company": "Ciena",
+      "publishedDate": "2026-12-10",
+      "firstSeenAt": "2026-12-21T10:06:06.208Z",
+      "sourceType": "Issuer earnings release",
+      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
+      "sourceTitle": "Ciena fiscal Q4 2026 and year-end results, December 10, 2026",
+      "transcriptStatus": "Transcript unreviewed; official quarterly materials linked",
+      "callUrl": "https://investor.ciena.com/financials/quarterly-results/",
+      "id": "cien-fy26-q4-20261210",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Ciena reports fiscal 2026 optical-networking results",
+      "fact": "Ciena reported Q4 revenue of $1.80 billion, up 33% year over year, and fiscal 2026 revenue of $6.47 billion, up 36%. Q4 gross margin was affected by approximately 3.4 percentage points from an excess and obsolete inventory charge, primarily associated with Routing and Switching and legacy 6500 products.",
+      "interpretation": "Company-wide results do not isolate AI-related revenue. The inventory charge qualifies the growth picture. This earnings release is a source record."
+    },
+    {
+      "segment": "data-centers",
+      "company": "Ciena",
+      "publishedDate": "2026-12-10",
+      "firstSeenAt": "2026-12-21T10:06:06.208Z",
+      "sourceType": "Issuer earnings release",
+      "url": "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/default.aspx",
+      "sourceTitle": "Ciena fiscal Q4 2026 and year-end results, December 10, 2026",
+      "transcriptStatus": "Transcript unreviewed; official quarterly materials linked",
+      "callUrl": "https://investor.ciena.com/financials/quarterly-results/",
+      "id": "cien-guidance-20261210",
+      "eventType": "GUIDANCE_INCREASE",
+      "status": "candidate",
+      "title": "Ciena raises fiscal 2027 revenue outlook",
+      "fact": "Ciena raised fiscal 2027 revenue guidance to $8.60 billion, plus or minus $200 million, representing 33% growth at the midpoint.",
+      "interpretation": "Forward guidance is not realized revenue or committed customer spending. Candidate pending human review; no supplier relationships changed."
+    },
+    {
+      "id": "nvda-10q-0001045810-26-000101",
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-12-09",
+      "firstSeenAt": "2026-12-10T05:41:43.456Z",
+      "sourceType": "SEC Form 10-Q",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "NVIDIA files Q3 10-Q with supply commitments and controls findings",
+      "fact": "NVIDIA reported $390 billion of supply and capacity commitments and $8 billion of prepaid supplier assets as of October 25, 2026. Management concluded disclosure controls were ineffective because of material weaknesses, while stating those weaknesses had not caused a misstatement of the historical or current quarterly financial statements.",
+      "interpretation": "Commitments are not completed spending or supplier revenue. The controls finding is a reporting-risk disclosure, not evidence that the reported financial statements were misstated. This filing is a source record, not an approved capital event.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "sourceTitle": "NVIDIA Form 10-Q, quarter ended October 25, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://investor.nvidia.com/"
+    },
+    {
+      "id": "mrvl-q3-0001104659-26-133339",
+      "segment": "data-centers",
+      "company": "Marvell Technology",
+      "publishedDate": "2026-12-01",
+      "firstSeenAt": "2026-12-09T07:46:01.917Z",
+      "sourceType": "Issuer-hosted SEC earnings exhibit",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Marvell reports fiscal Q3 2027 data-center growth",
+      "fact": "Marvell reported revenue of $3.155 billion, up 52% year over year, and data-center revenue growth of 75%. Operating cash flow was $775.5 million. Q4 revenue guidance was $3.900 billion, plus or minus 5%.",
+      "interpretation": "Reported revenue and cash flow are distinct from forward guidance. The release describes the Lumentum acquisition as proposed, not completed. This source record does not approve a capital event or change supplier relationships.",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm",
+      "sourceTitle": "Marvell December 1, 2026 earnings release, Exhibit 99.1",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://investor.marvell.com/"
+    },
+    {
+      "id": "hsai-q3-20261110",
+      "segment": "robotics",
+      "company": "Hesai",
+      "publishedDate": "2026-11-10",
+      "firstSeenAt": "2026-11-30T04:39:21.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Hesai reports robotics lidar and actuation shipments",
+      "fact": "Hesai reported Q3 robotics lidar shipments of 91,618 units, up 51.1% year over year, and robotic actuation module shipments of 23,405 units, up 96.8% from Q2. Company-wide revenue was RMB1,068.3 million, up 34.3% year over year; income from operations was RMB62.6 million, down 19.1%.",
+      "interpretation": "Shipment growth indicates reported sensing and motion-component activity; it does not establish customer capital spending or robotics-only revenue. This earnings release is a source record, not an approved capital event.",
+      "url": "https://investor.hesaitech.com/zh-hant/news-releases/news-release-details/hesai-group-reports-third-quarter-2026-unaudited-financial",
+      "sourceTitle": "Hesai Q3 2026 unaudited financial results, November 10, 2026",
+      "transcriptStatus": "Transcript unreviewed; official issuer earnings materials linked",
+      "callUrl": "https://investor.hesaitech.com/zh-hant/news-releases/news-release-details/hesai-group-reports-third-quarter-2026-unaudited-financial"
+    },
+    {
+      "segment": "data-centers",
+      "company": "Powell Industries",
+      "publishedDate": "2026-11-16",
+      "firstSeenAt": "2026-11-25T05:18:48.479Z",
+      "sourceType": "SEC-hosted issuer earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+      "sourceTitle": "Powell FY26 Q4 earnings release, November 16, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://www.powellind.com/",
+      "id": "powl-fy26-0000080420-26-000139",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Powell reports FY26 Q4 orders and data-center award",
+      "fact": "Powell reported Q4 revenue of $397 million and new orders of $710 million. The release reports a data-center order valued at approximately $85 million awarded during the quarter.",
+      "interpretation": "An award is not completed delivery, collected cash or recognized revenue. The earnings release is a source record; no supplier relationships are changed."
+    },
+    {
+      "segment": "data-centers",
+      "company": "Powell Industries",
+      "publishedDate": "2026-11-16",
+      "firstSeenAt": "2026-11-25T05:18:48.479Z",
+      "sourceType": "SEC-hosted issuer earnings release",
+      "url": "https://www.sec.gov/Archives/edgar/data/80420/000008042026000139/ex991-powlq4xfy2026earning.htm",
+      "sourceTitle": "Powell FY26 Q4 earnings release, November 16, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://www.powellind.com/",
+      "id": "powl-backlog-20261116",
+      "eventType": "BACKLOG_INCREASE",
+      "status": "candidate",
+      "title": "Powell reports backlog of $2.7 billion",
+      "fact": "Powell reported backlog of $2.7 billion at September 30, 2026, up 96% from the comparable fiscal 2025 period.",
+      "interpretation": "Backlog-increase candidate pending human review. Company-wide backlog spans multiple end markets and is not entirely data-center exposure or realized revenue."
+    },
+    {
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-11-17",
+      "firstSeenAt": "2026-11-19T08:43:06.075Z",
+      "transcriptStatus": "Transcript unreviewed; official investor call materials linked",
+      "callUrl": "https://investor.nvidia.com/",
+      "id": "nvda-q3fy27-0001045810-26-000088",
+      "sourceType": "Issuer earnings release / SEC Form 8-K",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "NVIDIA reports FY27 Q3 data-center revenue of $107.6 billion",
+      "fact": "NVIDIA reported total quarterly revenue of $115.8 billion and Data Center revenue of $107.6 billion, up 110% year over year. Q4 revenue guidance is $130 billion, plus or minus 3%; the quarter includes an additional week and guidance assumes no Data Center compute revenue from China.",
+      "interpretation": "Revenue is reported sales; Q4 guidance is forward-looking. No new contract, capex increase or approved capital event is inferred. The November 17 8-K furnishes the release and related financial materials.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm",
+      "sourceTitle": "NVIDIA November 17 8-K and FY27 Q3 issuer earnings release"
+    },
+    {
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-11-17",
+      "firstSeenAt": "2026-11-19T08:43:06.075Z",
+      "transcriptStatus": "Transcript unreviewed; official investor call materials linked",
+      "callUrl": "https://investor.nvidia.com/",
+      "id": "nvda-supply-commitments-20261117",
+      "sourceType": "Issuer press release",
+      "eventType": "SUPPLY_AGREEMENT",
+      "status": "candidate",
+      "title": "NVIDIA announces expanded substrate and packaging supply commitments",
+      "fact": "NVIDIA announced expanded manufacturing commitments involving Amkor, Foxconn, Kinsus, Samsung Electro-Mechanics, SPIL and TSMC. It describes new substrate agreements and expanded advanced-packaging capacity.",
+      "interpretation": "Supply-agreement candidate pending human review. Announced commitments are not proof of completed capacity construction or cash disbursement. No monetary value is inferred and supplier relationships have not been modified.",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-Commitments-With-Supply-Chain-Partners-to-Support-AI-Infrastructure-Buildout/default.aspx",
+      "sourceTitle": "NVIDIA supply-chain commitments release, November 17, 2026"
+    },
+    {
+      "id": "tsmc-6k-0001046179-26-000796",
+      "segment": "data-centers",
+      "company": "TSMC",
+      "publishedDate": "2026-11-10",
+      "firstSeenAt": "2026-11-11T15:03:24.648Z",
+      "sourceType": "SEC Form 6-K",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "TSMC reports October revenue of NT$586.89 billion",
+      "fact": "TSMC reported October consolidated revenue of approximately NT$586.89 billion, up 14.7% month over month and 59.7% year over year. January–October revenue totaled NT$4,485.62 billion, up 43.3% year over year.",
+      "interpretation": "Company-wide monthly revenue does not isolate AI or data-center demand, capital expenditures, or customer orders. This source record is not an approved capital event.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm",
+      "sourceTitle": "TSMC Form 6-K, October revenue report, November 10, 2026",
+      "transcriptStatus": "Monthly revenue report; no associated call transcript verified"
+    },
+    {
+      "id": "amd-q3-0000002488-26-000188",
+      "segment": "data-centers",
+      "company": "Advanced Micro Devices",
+      "publishedDate": "2026-11-03",
+      "firstSeenAt": "2026-11-10T14:56:36.673Z",
+      "sourceType": "SEC-hosted issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "AMD reports 97% data-center revenue growth",
+      "fact": "AMD reported Q3 revenue of $13.4 billion and Data Center segment revenue of $8.5 billion, up 97% year over year. The release attributes segment growth to EPYC processor demand and the launch of Instinct MI450 Series GPUs.",
+      "interpretation": "Segment revenue is reported sales, not a new supplier contract or capital-spending commitment. No capital event is automatically inferred.",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+      "sourceTitle": "Advanced Micro Devices earnings release, 2026-11-03",
+      "transcriptStatus": "Transcript unreviewed; official investor call materials linked",
+      "callUrl": "https://ir.amd.com/"
+    },
+    {
+      "id": "rok-fy26-0001024478-26-000045",
+      "segment": "robotics",
+      "company": "Rockwell Automation",
+      "publishedDate": "2026-11-05",
+      "firstSeenAt": "2026-11-10T14:56:36.673Z",
+      "sourceType": "SEC-hosted issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Rockwell reports FY26 results and FY27 outlook",
+      "fact": "Rockwell reported Q4 sales of $2.332 billion, up 1%, and organic sales growth of 3%. Intelligent Devices sales increased 5%; Software & Control sales increased 15%. FY27 guidance calls for reported sales growth of 4.5–7.5% and organic growth of 6–9%.",
+      "interpretation": "These segments include broader industrial automation, not robotics alone. A customer tariff refund program reduced Q4 reported and organic growth by approximately four percentage points. FY27 guidance is forward-looking and is not treated as a guidance increase or approved capital event.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1024478/000102447826000045/fy2026ex99.htm",
+      "sourceTitle": "Rockwell Automation earnings release, 2026-11-05",
+      "transcriptStatus": "Transcript unreviewed; official investor call materials linked",
+      "callUrl": "https://www.rockwellautomation.com/en-us/company/investor-relations.html"
+    },
+    {
+      "id": "msft-fy27q1-20261028",
+      "segment": "data-centers",
+      "company": "Microsoft",
+      "publishedDate": "2026-10-28",
+      "firstSeenAt": "2026-10-30T02:43:25.876Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Microsoft reports FY27 Q1 cloud growth and commercial obligations",
+      "fact": "Microsoft reported quarterly revenue of $92.3 billion, up 19% year over year. Microsoft Cloud revenue was $63.9 billion, up 30%; Azure revenue increased 48%. Commercial remaining performance obligations increased 73% to $677 billion.",
+      "interpretation": "Cloud demand and contractual obligations provide context for infrastructure demand. Remaining performance obligations are not current revenue or supplier purchase orders. This earnings release is not an approved capital event.",
+      "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+      "sourceTitle": "Microsoft FY27 Q1 earnings release, October 28, 2026",
+      "transcriptStatus": "Transcript unreviewed; official release and webcast materials linked",
+      "callUrl": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
+    },
+    {
+      "id": "meta-q3-20261021",
+      "segment": "data-centers",
+      "company": "Meta Platforms",
+      "publishedDate": "2026-10-21",
+      "firstSeenAt": "2026-10-30T02:43:25.876Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Meta reports Q3 capital expenditures of $34.91 billion",
+      "fact": "Meta reported Q3 revenue of $64.60 billion and capital expenditures, including principal payments on finance leases, of $34.91 billion. Operating cash flow was $32.79 billion and free cash flow was negative $2.12 billion.",
+      "interpretation": "Reported company-wide capital spending is relevant to infrastructure demand but does not identify supplier allocations. No increase versus prior guidance or data-center-only spending amount is inferred. This is a source record, not an approved capital event.",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+      "sourceTitle": "Meta Q3 earnings release, October 21, 2026",
+      "transcriptStatus": "Transcript unreviewed; official investor materials linked",
+      "callUrl": "https://investor.atmeta.com/"
+    },
+    {
+      "id": "ter-q3-20261027",
+      "segment": "robotics",
+      "company": "Teradyne",
+      "publishedDate": "2026-10-27",
+      "firstSeenAt": "2026-10-28T02:37:20.937Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Teradyne reports Q3 results and Robotics profitability",
+      "fact": "Teradyne reported Q3 revenue of approximately $1.306 billion. Its release states Robotics achieved profitability and its highest third-quarter revenue to date. Q4 company-wide revenue guidance is $1.25–1.35 billion.",
+      "interpretation": "Company-wide revenue is not Robotics revenue. The Robotics profitability statement is issuer-reported; no separate margin is inferred here. Guidance is forward-looking, not an awarded contract or approved capital event.",
+      "url": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results",
+      "sourceTitle": "Teradyne Q3 earnings release, October 27, 2026",
+      "transcriptStatus": "Call scheduled October 28 at 8:30 a.m. ET, after this check; transcript not yet reviewed",
+      "callUrl": "https://investors.teradyne.com/"
+    },
+    {
+      "id": "tsla-10q-0001628280-26-066775",
+      "segment": "robotics",
+      "company": "Tesla",
+      "publishedDate": "2026-10-22",
+      "firstSeenAt": "2026-10-26T13:55:29.946Z",
+      "sourceType": "SEC Form 10-Q",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "Tesla Q3 10-Q describes capital-spending outlook and undrawn credit capacity",
+      "fact": "Tesla expects 2026 capital expenditures above $20 billion across compute, data centers, manufacturing, R&D and other assets. It reports $30 billion of unused committed senior unsecured credit capacity at September 30, 2026.",
+      "interpretation": "Forward-looking company-wide spending is not robotics-only spending or completed investment. Unused commitments are not cash borrowed. Prior guidance was not compared, so no CAPEX_INCREASE is inferred. Selected passages reviewed, not a full filing audit.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+      "sourceTitle": "Tesla Form 10-Q, accession 0001628280-26-066775, filed October 22, 2026",
+      "transcriptStatus": "No earnings-call transcript reviewed; official call materials linked",
+      "callUrl": "https://ir.tesla.com/"
+    },
+    {
+      "id": "lrcx-8k-0000707549-26-000052",
+      "segment": "data-centers",
+      "company": "Lam Research",
+      "publishedDate": "2026-10-21",
+      "firstSeenAt": "2026-10-26T05:11:26.603Z",
+      "sourceType": "SEC Form 8-K and earnings exhibit",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "Lam Research reports September-quarter results in October 21 8-K",
+      "fact": "Lam's earnings exhibit reports revenue of $8.22 billion, GAAP gross margin of 52.3% and diluted EPS of $2.19 for the quarter ended September 27, 2026. December-quarter revenue guidance is $8.60 billion plus or minus $400 million.",
+      "interpretation": "Reported results and forward-looking guidance are distinct. These company-wide figures do not establish AI-only revenue, a supplier award or an approved capital event. The earnings information is furnished under Item 2.02.",
+      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx-20261021.htm",
+      "sourceTitle": "Lam Research Form 8-K, accession 0000707549-26-000052, and Exhibit 99.1",
+      "transcriptStatus": "Issuer-hosted transcript surfaced in search but contents unreviewed",
+      "callUrl": "https://investor.lamresearch.com/"
+    },
+    {
+      "id": "abb-q3-20261020",
+      "segment": "data-centers",
+      "company": "ABB",
+      "publishedDate": "2026-10-20",
+      "firstSeenAt": "2026-10-21T05:34:11.007Z",
+      "sourceType": "Issuer quarterly release distributed through Nasdaq",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "ABB reports Q3 orders and data-center demand; Robotics sale remains pending",
+      "fact": "ABB reported Q3 orders of $12.055 billion, up 40%, and revenue of $9.701 billion, up 14%. Management reported triple-digit data-center order growth. Its financial notes describe the Robotics sale to SoftBank as expected in Q4 2026, subject to regulatory approvals and customary closing conditions.",
+      "interpretation": "Group results are not Robotics-only results. Order growth is not recognized revenue or a named supplier award. The Robotics transaction is pending, not completed. Selected release sections were reviewed; no capital event is classified.",
+      "url": "https://attachment.news.eu.nasdaq.com/a432a6ff77b9f9e09c9fe0318fd0bbdee",
+      "sourceTitle": "ABB Q3 2026 interim report, October 20, 2026",
+      "transcriptStatus": "Full earnings-call transcript unreviewed; official webcast materials linked",
+      "callUrl": "https://global.abb/group/en/investors/results-and-reports/quarterly-results-webcast"
+    },
+    {
+      "id": "tsmc-q3-20261015",
+      "segment": "data-centers",
+      "company": "TSMC",
+      "publishedDate": "2026-10-15",
+      "firstSeenAt": "2026-10-20T05:58:02.566Z",
+      "sourceType": "Issuer quarterly results page",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "TSMC reports Q3 revenue and Q4 outlook",
+      "fact": "TSMC's Q3 2026 results page reports revenue of US$46.72 billion, gross margin of 66.4% and operating margin of 58.7%. Q4 guidance is US$52.3–54.3 billion revenue, 65–67% gross margin and 56.5–58.5% operating margin.",
+      "interpretation": "Quarterly results and forward-looking guidance are distinct. These company-wide figures do not isolate AI revenue or establish supplier orders, new capital spending or completed expansion. No capital event is classified.",
+      "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+      "sourceTitle": "TSMC Q3 2026 quarterly results, October 15, 2026",
+      "transcriptStatus": "Official transcript link listed on results page; contents unreviewed",
+      "callUrl": "https://investor.tsmc.com/english/quarterly-results/2026/q3"
+    },
+    {
+      "id": "asml-q3-20261014",
+      "segment": "data-centers",
+      "company": "ASML",
+      "publishedDate": "2026-10-14",
+      "firstSeenAt": "2026-10-14T14:01:37.465Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "ASML reports Q3 results and discusses equipment-capacity constraints",
+      "fact": "ASML reported Q3 net sales of EUR 11.662 billion and net income of EUR 4.960 billion. It expects 2026 sales of EUR 44–45 billion. Management said planned supply would not fully meet customer demand in 2027 and 2028 and is investigating additional 2028 capacity.",
+      "interpretation": "Results are reported financial facts; demand and capacity statements are management expectations. Investigating capacity is not an approved expansion or disclosed capital-spending commitment. No capital event is classified.",
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+      "sourceTitle": "ASML Q3 2026 earnings release, October 14, 2026",
+      "transcriptStatus": "Video-interview transcript listed but unreviewed; full investor-call transcript not verified",
+      "callUrl": "https://www.investor.asml.com/quarterly-results"
+    },
+    {
+      "id": "nvda-uk-compute-commitment-20261013",
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-10-13",
+      "firstSeenAt": "2026-10-14T14:01:37.465Z",
+      "sourceType": "Issuer commitment announcement",
+      "eventType": "INVESTMENT_COMMITMENT",
+      "status": "candidate",
+      "title": "NVIDIA announces five-year UK compute donation valued at $250 million",
+      "fact": "NVIDIA announced $50 million in annual compute access over five years for UK agentic safety and security research, including robotics safety. Access is to be funded through UK-based NVIDIA Cloud Partners; provider selection, architecture and commercial terms remain to be agreed.",
+      "interpretation": "Announced compute-access donation, not completed cash disbursement or a supplier contract. The $250 million is the issuer's stated valuation. Candidate commitment classification requires human review; no supplier relationships are changed.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-commits-250-million-to-advance-uk-agentic-safety-and-security-research-over-the-next-five-years",
+      "sourceTitle": "NVIDIA UK research commitment announcement, October 13, 2026",
+      "transcriptStatus": "Issuer announcement; no related earnings transcript verified",
+      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+    },
+    {
+      "id": "nvda-csco-usfp-20261012",
+      "segment": "data-centers",
+      "company": "NVIDIA / Cisco",
+      "publishedDate": "2026-10-12",
+      "firstSeenAt": "2026-10-13T14:02:07.290Z",
+      "sourceType": "Issuer product announcement",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "NVIDIA and Cisco announce planned USFP optical-networking form factor",
+      "fact": "NVIDIA and Cisco announced plans for Ultra-Dense Small Form Factor Pluggable optical modules for AI infrastructure. They are working with TE Connectivity and Amphenol on cages, connectors and modules, and plan an open specification through a community-led multi-source project.",
+      "interpretation": "A planned technical ecosystem, not a disclosed purchase commitment, customer award or completed deployment. No order value, capital-spending amount or supplier revenue is established by this announcement. No capital event is classified and supplier relationships are unchanged.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-cisco-introduce-new-pluggable-optics-form-factor-to-scale-ai-factories",
+      "sourceTitle": "NVIDIA and Cisco USFP announcement, October 12, 2026",
+      "transcriptStatus": "Product announcement; no related earnings transcript verified",
+      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+    },
+    {
+      "id": "waymo-debt-20261008",
+      "segment": "robotics",
+      "company": "Waymo",
+      "publishedDate": "2026-10-08",
+      "firstSeenAt": "2026-10-13T06:32:14.000Z",
+      "sourceType": "Issuer financing announcement",
+      "eventType": "PROJECT_FINANCING",
+      "status": "candidate",
+      "title": "Waymo reports closing a $5 billion term loan",
+      "fact": "Waymo's CFO reported closing a $5 billion term loan on October 8, its first debt financing, to support expansion of autonomous ride-hailing in the US and internationally. PIMCO, Blackstone and Sixth Street participated as lead syndicated lenders.",
+      "interpretation": "Closing is issuer-reported, not merely planned. Candidate financing classification requires human review: the announcement describes business expansion financing, not a ring-fenced project loan, completed fleet spending or supplier purchases. Detailed loan terms and Alphabet filings were not reviewed.",
+      "url": "https://waymo.com/blog/2026/10/waymo-closes-5-billion-debt-financing/",
+      "sourceTitle": "Waymo CFO financing announcement, October 8, 2026",
+      "transcriptStatus": "Issuer announcement; no related earnings transcript verified",
+      "callUrl": "https://waymo.com/blog/"
+    },
+    {
+      "id": "ter-edge-ai-test-launch-20261012",
+      "segment": "robotics",
+      "company": "Teradyne",
+      "publishedDate": "2026-10-12",
+      "firstSeenAt": "2026-10-13T06:32:14.000Z",
+      "sourceType": "Issuer product release",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "Teradyne launches semiconductor test platform for edge AI",
+      "fact": "Teradyne introduced the UltraFLEXplus S series and its S24 tester for engineering and production testing of edge-AI devices across automotive, industrial and consumer applications.",
+      "interpretation": "Adjacent sensing and compute supply-chain context, not a Robotics-segment order. The product launch does not disclose a customer contract, order value, capital-spending increase or realized revenue. No capital event is classified.",
+      "url": "https://investors.teradyne.com/news-events/press-releases/detail/453/teradyne-introduces-ultraflexplus-s-series-for-edge-ai-applications",
+      "sourceTitle": "Teradyne October 12, 2026 UltraFLEXplus S release",
+      "transcriptStatus": "Product release; no related earnings transcript verified",
+      "callUrl": "https://investors.teradyne.com/news-events"
+    },
+    {
+      "id": "yaskawa-h1-20261009",
+      "segment": "robotics",
+      "company": "Yaskawa Electric",
+      "publishedDate": "2026-10-09",
+      "firstSeenAt": "2026-10-13T00:30:05.245Z",
+      "sourceType": "Issuer financial results",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Yaskawa reports divergent Motion Control and Robotics results",
+      "fact": "For the six months ended August 31, Yaskawa reported Motion Control revenue of ¥137.286 billion, up 21.7%, and Robotics revenue of ¥118.404 billion, down 0.7%. Robotics operating profit fell 43.3%. The issuer described ERP-related production and shipment disruption and European restructuring costs.",
+      "interpretation": "These are first-half segment results, not quarterly-only results or robot order counts. Growth in Motion Control does not establish growth in Robotics. Selected summary and segment sections were reviewed; no capital-event classification is approved.",
+      "url": "https://www.yaskawa-global.com/wp-content/uploads/2026/10/20261009_en.pdf",
+      "sourceTitle": "Yaskawa October 9, 2026 first-half consolidated results",
+      "transcriptStatus": "No transcript verified; report schedules a Japanese results briefing for October 13 JST",
+      "callUrl": "https://www.yaskawa-global.com/ir/materials/br"
+    },
+    {
+      "id": "tsmc-september-sales-20261008",
+      "segment": "data-centers",
+      "company": "TSMC",
+      "publishedDate": "2026-10-08",
+      "firstSeenAt": "2026-10-13T00:30:05.245Z",
+      "sourceType": "Issuer monthly revenue report",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "TSMC reports September consolidated revenue",
+      "fact": "TSMC reported September revenue of approximately NT$511.86 billion, down 0.6% month over month and up 54.6% year over year. January–September revenue totaled NT$3,898.73 billion, up 41.1%.",
+      "interpretation": "Company-wide revenue does not isolate AI demand, customer capital expenditure, capacity additions or profit. This monthly operating report is not a quarterly earnings release or approved capital event.",
+      "url": "https://pr.tsmc.com/schinese/news/3343",
+      "sourceTitle": "TSMC October 8, 2026 September revenue report",
+      "transcriptStatus": "Monthly sales release; no associated transcript verified",
+      "callUrl": "https://investor.tsmc.com/english/financial-calendar"
+    },
+    {
+      "id": "nvda-us-science-commitment-20261008",
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-10-08",
+      "firstSeenAt": "2026-10-13T00:30:05.245Z",
+      "sourceType": "Issuer press release",
+      "eventType": "INVESTMENT_COMMITMENT",
+      "status": "candidate",
+      "title": "NVIDIA announces five-year US science commitments",
+      "fact": "NVIDIA announced commitments valued at $1 billion over five years to support US science and quantum computing, including higher-education research institutions and cloud service providers supporting government missions.",
+      "interpretation": "Candidate commitment pending human review. The announced value is not evidence of cash already disbursed, completed construction, a government funding award, or a quantified supplier contract. The release does not provide a cash-versus-in-kind breakdown.",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Commits-1-Billion-to-Advance-US-Science-Over-the-Next-Five-Years/default.aspx",
+      "sourceTitle": "NVIDIA October 8, 2026 US science commitment release",
+      "transcriptStatus": "Announcement; no associated earnings transcript verified",
+      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+    },
+    {
+      "id": "nvda-repurchase-authorization-20260928",
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-09-28",
+      "firstSeenAt": "2026-10-06T14:01:28.897Z",
+      "sourceType": "Issuer press release",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "NVIDIA increases share repurchase authorization",
+      "fact": "NVIDIA announced a $150 billion increase in its share repurchase authorization, bringing the remaining authorization to $235 billion. The issuer expects to execute the remaining program through fiscal year 2028.",
+      "interpretation": "Historical backfill discovered October 6. Authorization is not evidence of completed repurchases, infrastructure investment or supplier payments. Retained as issuer capital-allocation context; no capital-event classification is approved or inferred from the existing taxonomy.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase",
+      "sourceTitle": "NVIDIA September 28, 2026 share repurchase authorization release",
+      "transcriptStatus": "Press release; no associated earnings transcript verified",
+      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+    },
+    {
+      "id": "amd-world-labs-agreement-20260928",
+      "segment": "data-centers",
+      "company": "Advanced Micro Devices",
+      "publishedDate": "2026-09-28",
+      "firstSeenAt": "2026-10-05T14:04:34.921Z",
+      "sourceType": "Issuer acquisition announcement",
+      "eventType": "M&A_TRANSACTION",
+      "status": "candidate",
+      "title": "AMD announces agreement to acquire World Labs",
+      "fact": "AMD announced a definitive agreement to acquire World Labs in an all-stock transaction valued at approximately $8.2 billion. The September 28 release expects closing by year-end 2026, subject to regulatory approvals and customary conditions, and describes World Labs' spatial-intelligence and robotic-learning research.",
+      "interpretation": "Historical backfill discovered October 5. Candidate M&A classification pending human review; the agreement is not a completed acquisition or cash capital expenditure. Relevance spans AI compute and physical AI, but no supplier award or customer revenue is inferred. Supplier relationships remain unchanged.",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1299/amd-to-acquire-world-labs-to-advance-the-future-of-ai-compute",
+      "sourceTitle": "AMD September 28, 2026 World Labs acquisition announcement",
+      "transcriptStatus": "Acquisition release; no associated transcript verified",
+      "callUrl": "https://ir.amd.com/news-events"
+    },
     {
       "id": "tsla-8k-0001628280-26-064366",
       "segment": "robotics",
@@ -20,21 +546,38 @@
       "callUrl": "https://ir.tesla.com"
     },
     {
-      "id": "eqix-atnorth-completion-20260902",
+      "id": "amat-besi-epic-20261001",
       "segment": "data-centers",
-      "company": "Equinix",
-      "publishedDate": "2026-09-02",
-      "firstSeenAt": "2026-10-04T20:38:30.540Z",
-      "sourceType": "Corrected issuer press release",
-      "eventType": "M&A_TRANSACTION",
-      "status": "candidate",
-      "title": "Equinix and CPP Investments report completed atNorth acquisition",
-      "fact": "The corrected September 2 release reports completion of the US$4 billion atNorth acquisition. Equinix's approximately 34% interest carries a US$895 million commitment. The release separately describes a US$4.1 billion financing package for the transaction and business expansion.",
-      "interpretation": "Historical backfill discovered October 4; candidate M&A classification pending human review. Completion is issuer-reported, while the financing package is not proof that all funds have been drawn or deployed. Neither total transaction value nor financing equals Equinix-only capital expenditure. Supplier relationships are unchanged.",
-      "url": "https://investor.equinix.com/news-events/press-releases/detail/1123/cpp-investments-and-equinix-complete-atnorth-acquisition-to",
-      "sourceTitle": "Equinix corrected September 2 atNorth completion release",
-      "transcriptStatus": "Transaction release; no associated transcript verified",
-      "callUrl": "https://investor.equinix.com/news-events"
+      "company": "Applied Materials",
+      "publishedDate": "2026-10-01",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer partnership release",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "Applied Materials and Besi expand advanced-packaging collaboration",
+      "fact": "Applied Materials announced an expanded strategic partnership with Besi, including participation as an EPIC innovation partner and advanced-packaging co-development.",
+      "interpretation": "The announcement does not establish a quantified funding commitment or a completed equipment purchase. No supply-contract or capital-event classification is approved.",
+      "url": "https://ir.appliedmaterials.com/node/29676/pdf",
+      "sourceTitle": "Applied Materials — 2026-10-01 — Issuer partnership release",
+      "transcriptStatus": "Partnership release; no associated earnings transcript reviewed",
+      "callUrl": "https://ir.appliedmaterials.com/node/29676/pdf"
+    },
+    {
+      "id": "fanuc-hitachi-validation-20260930",
+      "segment": "robotics",
+      "company": "FANUC",
+      "publishedDate": "2026-09-30",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer collaboration release",
+      "eventType": "PRESS_RELEASE",
+      "status": "source_verified",
+      "title": "FANUC and Hitachi announce factory validation collaboration",
+      "fact": "FANUC and Hitachi announced joint validation in Hitachi factories, with customer rollout intended for fiscal 2027.",
+      "interpretation": "Validation and an intended rollout are not a paid supply award, completed customer deployment or disclosed investment amount.",
+      "url": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260930.html",
+      "sourceTitle": "FANUC — 2026-09-30 — Issuer collaboration release",
+      "transcriptStatus": "Collaboration release; no associated earnings transcript reviewed",
+      "callUrl": "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260930.html"
     },
     {
       "id": "orcl-fy27-q1-20260910",
@@ -71,21 +614,38 @@
       "callUrl": "https://investor.nvidia.com/events-and-presentations"
     },
     {
-      "id": "orcl-fy26-q4-20260610",
+      "id": "eqix-atnorth-completion-20260902",
       "segment": "data-centers",
-      "company": "Oracle",
-      "publishedDate": "2026-06-10",
-      "firstSeenAt": "2026-09-08T14:01:23.205Z",
-      "sourceType": "Issuer earnings release",
-      "eventType": "EARNINGS_RELEASE",
+      "company": "Equinix",
+      "publishedDate": "2026-09-02",
+      "firstSeenAt": "2026-10-04T20:38:30.540Z",
+      "sourceType": "Corrected issuer press release",
+      "eventType": "M&A_TRANSACTION",
+      "status": "candidate",
+      "title": "Equinix and CPP Investments report completed atNorth acquisition",
+      "fact": "The corrected September 2 release reports completion of the US$4 billion atNorth acquisition. Equinix's approximately 34% interest carries a US$895 million commitment. The release separately describes a US$4.1 billion financing package for the transaction and business expansion.",
+      "interpretation": "Historical backfill discovered October 4; candidate M&A classification pending human review. Completion is issuer-reported, while the financing package is not proof that all funds have been drawn or deployed. Neither total transaction value nor financing equals Equinix-only capital expenditure. Supplier relationships are unchanged.",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/1123/cpp-investments-and-equinix-complete-atnorth-acquisition-to",
+      "sourceTitle": "Equinix corrected September 2 atNorth completion release",
+      "transcriptStatus": "Transaction release; no associated transcript verified",
+      "callUrl": "https://investor.equinix.com/news-events"
+    },
+    {
+      "id": "mrvl-fy27-q2-20260827",
+      "segment": "data-centers",
+      "company": "Marvell Technology",
+      "publishedDate": "2026-08-27",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "8-K earnings exhibit 99.1",
+      "eventType": "SEC_FILING",
       "status": "source_verified",
-      "title": "Oracle FY2026 results: cloud infrastructure and funding disclosures",
-      "fact": "Oracle reported Q4 cloud infrastructure revenue of $5.8 billion and remaining performance obligations of $638 billion. It reported $43 billion of debt and $5 billion of equity financing raised in FY2026, while approximately $40 billion of FY2027 financing was an expectation.",
-      "interpretation": "Historical earnings coverage added September 8. RPO is contracted future revenue, not current revenue or cash received. Completed financing and expected future financing must be tracked separately; no capital-event approval is implied.",
-      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/",
-      "sourceTitle": "Oracle June 10 FY2026 earnings release",
-      "transcriptStatus": "Transcript not reviewed",
-      "callUrl": "https://investor.oracle.com/Home/"
+      "title": "Marvell reports FY2027 Q2 Data Center growth",
+      "fact": "Marvell reported quarterly revenue of $2.739 billion, up 37% year over year, and Data Center revenue growth of 46%.",
+      "interpretation": "Supplier revenue growth does not identify a particular customer capital commitment.",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
+      "sourceTitle": "Marvell Technology — 2026-08-27 — 8-K earnings exhibit 99.1",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm"
     },
     {
       "id": "nvda-fy27-q2-20260826",
@@ -105,6 +665,228 @@
       "callUrl": "https://investor.nvidia.com/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf"
     },
     {
+      "id": "nvda-financing-candidate-20260826",
+      "segment": "data-centers",
+      "company": "NVIDIA",
+      "publishedDate": "2026-08-26",
+      "firstSeenAt": "2026-09-08T00:18:52Z",
+      "sourceType": "Earnings release",
+      "eventType": "PROJECT_FINANCING",
+      "status": "candidate",
+      "title": "AI infrastructure financing platform announcement",
+      "fact": "NVIDIA's earnings release describes partnerships intended to mobilize third-party capital for AI infrastructure, subject to definitive agreements.",
+      "interpretation": "Candidate financing event. Announced mobilization targets are not completed funding, deployed capital, or NVIDIA capital expenditures.",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
+      "sourceTitle": "NVIDIA Q2 FY2027 earnings release — Data Center highlights",
+      "transcriptStatus": "Candidate requires researcher review",
+      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+    },
+    {
+      "id": "hsai-q2-20260818",
+      "segment": "robotics",
+      "company": "Hesai",
+      "publishedDate": "2026-08-18",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Hesai distinguishes robotics and ADAS lidar shipments",
+      "fact": "Hesai reported year-over-year robotics lidar shipment growth of 193%, compared with 60% growth in ADAS lidar shipments in Q2.",
+      "interpretation": "Growth rates cover different categories and are not interchangeable with revenue growth, installed fleets or market share. No independent market-share verification is implied.",
+      "url": "https://investor.hesaitech.com/news-releases/news-release-details/hesai-group-reports-second-quarter-2026-unaudited-financial",
+      "sourceTitle": "Hesai — 2026-08-18 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.hesaitech.com/news-releases/news-release-details/hesai-group-reports-second-quarter-2026-unaudited-financial"
+    },
+    {
+      "id": "csco-fy26-q4-20260812",
+      "segment": "data-centers",
+      "company": "Cisco Systems",
+      "publishedDate": "2026-08-12",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Cisco distinguishes AI infrastructure orders from revenue",
+      "fact": "Cisco reported $9.3 billion of FY2026 AI infrastructure orders from hyperscalers, including $4 billion in Q4, and $4 billion of FY2026 revenue from that business.",
+      "interpretation": "Orders and recognized revenue are distinct and must not be added together or treated as customer cash expenditures.",
+      "url": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx",
+      "sourceTitle": "Cisco Systems — 2026-08-12 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.cisco.com/events-and-presentations/event-details/2026/Cisco-Q4FY26-Earnings-Results/default.aspx"
+    },
+    {
+      "id": "ter-credit-0001193125-26-342367",
+      "segment": "robotics",
+      "company": "Teradyne",
+      "publishedDate": "2026-08-10",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Form 8-K, Items 1.01 and 2.03",
+      "eventType": "PROJECT_FINANCING",
+      "status": "candidate",
+      "title": "Teradyne enters a $1 billion revolving credit facility",
+      "fact": "Teradyne’s August 10 8-K reports an August 7 agreement for a five-year senior secured $1 billion revolving credit facility. The filing states that no funds had been borrowed at that time; proceeds may support working capital and general corporate purposes.",
+      "interpretation": "Candidate classification pending human review. Available borrowing capacity is not debt cash raised or robotics-project funding. Items 1.01 and 2.03 were read; the underlying credit-agreement exhibit was not reviewed in full.",
+      "url": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-342367/ter-20260807.htm",
+      "sourceTitle": "Teradyne — 2026-08-10 — Form 8-K, Items 1.01 and 2.03",
+      "transcriptStatus": "Financing filing; no associated earnings transcript verified",
+      "callUrl": "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-342367/ter-20260807.htm",
+      "eventDate": "2026-08-07"
+    },
+    {
+      "id": "lrcx-fy26-10k-20260807",
+      "segment": "data-centers",
+      "company": "Lam Research",
+      "publishedDate": "2026-08-07",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer-linked Form 10-K",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "Lam discloses higher combined capital and intangible-asset purchases",
+      "fact": "Lam’s FY2026 cash-flow statement reports $966.405 million of capital expenditures and intangible-asset purchases, versus $759.186 million in FY2025. MD&A discusses US laboratory and global manufacturing investment.",
+      "interpretation": "The cash-flow line combines capital expenditures and intangible assets; it is not a standalone manufacturing-capex measure. Only selected cash-flow and MD&A sections were reviewed.",
+      "url": "https://app.quotemedia.com/data/downloadFiling?cdn=a58384d0433384caef0055a00b1ffe0e&companyName=Lam+Research+Corporation&dateFiled=2026-08-07&formType=10-K&ref=320254932&symbol=LRCX&type=PDF&webmasterId=101533",
+      "sourceTitle": "Lam Research — 2026-08-07 — Issuer-linked Form 10-K",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.lamresearch.com/quarterly-results"
+    },
+    {
+      "id": "irm-q2-20260805",
+      "segment": "data-centers",
+      "company": "Iron Mountain",
+      "publishedDate": "2026-08-05",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Iron Mountain reports data-center leasing across different periods",
+      "fact": "Iron Mountain reported 110 MW of year-to-date data-center leasing as of its earnings announcement, including 13 MW in Q2 and 75 MW in July.",
+      "interpretation": "The 110 MW figure includes July activity and is not Q2-only leasing or proof of operating capacity. No construction expenditure is derived from leased megawatts.",
+      "url": "https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Second-Quarter-2026-Results/default.aspx",
+      "sourceTitle": "Iron Mountain — 2026-08-05 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Second-Quarter-2026-Results/default.aspx"
+    },
+    {
+      "id": "amd-q2-8k-exhibit-20260804",
+      "segment": "data-centers",
+      "company": "Advanced Micro Devices",
+      "publishedDate": "2026-08-04",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "8-K earnings exhibit 99.1",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "AMD reports Data Center segment growth",
+      "fact": "AMD reported Q2 Data Center revenue of $6.7 billion, up 107% year over year.",
+      "interpretation": "Segment revenue is operating evidence, not a disclosed hyperscaler capital budget or a named customer order. The issuer-hosted earnings exhibit was reviewed.",
+      "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000121/q22026991.htm",
+      "sourceTitle": "Advanced Micro Devices — 2026-08-04 — 8-K earnings exhibit 99.1",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000121/q22026991.htm"
+    },
+    {
+      "id": "cmi-10q-0000026172-26-000029",
+      "segment": "data-centers",
+      "company": "Cummins",
+      "publishedDate": "2026-08-04",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Form 10-Q, Distribution MD&A",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "Cummins links distribution growth to power-generation demand",
+      "fact": "Cummins reported Q2 Distribution segment sales of $3.326 billion versus $3.041 billion a year earlier, citing North American power-generation demand, particularly data centers.",
+      "interpretation": "The segment includes more than data centers and does not provide a standalone AI or backup-generation revenue allocation. Selected 10-Q MD&A passages were reviewed.",
+      "url": "https://investor.cummins.com/sec-filings/all-sec-filings/content/0000026172-26-000029/cmi-20260630.htm",
+      "sourceTitle": "Cummins — 2026-08-04 — Form 10-Q, Distribution MD&A",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.cummins.com/sec-filings/all-sec-filings/content/0000026172-26-000029/cmi-20260630.htm"
+    },
+    {
+      "id": "blackrock-tokenized-cash-20260803",
+      "segment": "tokenized-capital",
+      "company": "BlackRock",
+      "publishedDate": "2026-08-03",
+      "firstSeenAt": "2026-09-08T00:18:52Z",
+      "sourceType": "Issuer press release",
+      "eventType": "INVESTMENT_COMMITMENT",
+      "status": "source_verified",
+      "title": "BlackRock expands tokenized cash-management products",
+      "fact": "BlackRock announced tokenized money-market products and described token minting, burning, and transfer processes tied to fund records.",
+      "interpretation": "This supports a tokenized-cash product signal. It does not by itself establish secondary-market liquidity, institutional scale, or a completed settlement-network contract.",
+      "url": "https://www.blackrock.com/cash/en-us/press-release-t3",
+      "sourceTitle": "BlackRock Cash Management tokenized products release",
+      "transcriptStatus": "No earnings transcript reviewed",
+      "callUrl": "https://www.blackrock.com/corporate/investor-relations"
+    },
+    {
+      "id": "powl-data-center-award-20260803",
+      "segment": "data-centers",
+      "company": "Powell Industries",
+      "publishedDate": "2026-08-03",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "CONTRACT_AWARD",
+      "status": "candidate",
+      "title": "Powell reports a data-center order exceeding $400 million",
+      "fact": "Powell’s FY2026 Q3 release describes a previously announced data-center order exceeding $400 million for behind-the-meter, on-site generation assets.",
+      "interpretation": "Candidate classification pending human review. This is historical confirmation in an earnings release, not a newly dated award on August 3. Customer identity, delivery completion and cash collection are not inferred.",
+      "url": "https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-third-quarter-fiscal-2026-results",
+      "sourceTitle": "Powell Industries — 2026-08-03 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-third-quarter-fiscal-2026-results"
+    },
+    {
+      "id": "fanuc-q1-qa-20260731",
+      "segment": "robotics",
+      "company": "FANUC",
+      "publishedDate": "2026-07-31",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer quarterly Q&A summary",
+      "eventType": "EARNINGS_CALL",
+      "status": "source_verified",
+      "title": "FANUC distinguishes physical-AI trials from production demand",
+      "fact": "FANUC’s first-quarter Q&A summary describes physical-AI activity as mainly trials and says existing robot factories have room for additional equipment. New buildings would depend on demand exceeding the current outlook.",
+      "interpretation": "This is an issuer-prepared Q&A summary, not a verbatim transcript. It does not establish approved new-factory spending or commercial production orders.",
+      "url": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/qasummary202606_e.pdf",
+      "sourceTitle": "FANUC — 2026-07-31 — Issuer quarterly Q&A summary",
+      "transcriptStatus": "Two-page issuer Q&A summary reviewed October 4; full-call transcript not verified",
+      "callUrl": "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/qasummary202606_e.pdf"
+    },
+    {
+      "id": "amzn-10q-0001018724-26-000026",
+      "segment": "data-centers",
+      "company": "Amazon",
+      "publishedDate": "2026-07-30",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Form 10-Q, cash expenditure discussion",
+      "eventType": "SEC_FILING",
+      "status": "source_verified",
+      "title": "Amazon reports cash capital expenditures in Q2 10-Q",
+      "fact": "Cash capital expenditures were $53.1 billion in Q2 and $96.3 billion in the first half of 2026. Amazon attributes this primarily to technology infrastructure, most of which supports AWS growth, and additional fulfillment-network capacity.",
+      "interpretation": "Company-wide cash spending cannot be allocated entirely to AWS, AI or Zoox. Selected cash-flow/MD&A passages were reviewed; this is not a full 10-Q audit.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+      "sourceTitle": "Amazon — 2026-07-30 — Form 10-Q, cash expenditure discussion",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://ir.aboutamazon.com/events/default.aspx"
+    },
+    {
+      "id": "pwr-q2-20260730",
+      "segment": "data-centers",
+      "company": "Quanta Services",
+      "publishedDate": "2026-07-30",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Quanta reports backlog and remaining performance obligations",
+      "fact": "Quanta reported $53.4 billion of backlog and $33.6 billion of remaining performance obligations at Q2 2026.",
+      "interpretation": "Backlog and RPO have different definitions; neither is current cash receipts or a data-center-only order book. The release was reviewed, not the entire related 10-Q.",
+      "url": "https://investors.quantaservices.com/news-events/press-releases/detail/402/quanta-services-reports-second-quarter-2026-results",
+      "sourceTitle": "Quanta Services — 2026-07-30 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investors.quantaservices.com/news-events/press-releases/detail/402/quanta-services-reports-second-quarter-2026-results"
+    },
+    {
       "id": "msft-fy26-q4-20260729",
       "segment": "data-centers",
       "company": "Microsoft",
@@ -113,13 +895,14 @@
       "sourceType": "Earnings materials",
       "eventType": "EARNINGS_RELEASE",
       "status": "source_verified",
-      "title": "Microsoft publishes FY2026 Q4 earnings materials",
-      "fact": "Microsoft's official earnings page provides the quarterly release, financial statements, and earnings-related downloads.",
-      "interpretation": "Review cash purchases of property and equipment separately from finance leases before classifying a capital-expenditure event.",
+      "title": "Microsoft distinguishes capital expenditures, cash purchases and finance leases",
+      "fact": "In its FY2026 Q4 call, Microsoft reported $41 billion of capital expenditures, $5.6 billion of finance leases and $35.8 billion of cash paid for property and equipment. Management expected approximately $175 billion of calendar-2026 capital expenditures, reflecting a lease-classification shift while underlying investment expectations were unchanged.",
+      "interpretation": "Reported capital expenditures and cash PP&E purchases are different measures; rounded figures should not be forced into an exact reconciliation. The calendar-year outlook is guidance, not completed spending or a newly approved capital event.",
       "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q4/press-release-webcast",
       "sourceTitle": "Microsoft FY2026 Q4 earnings materials",
-      "transcriptStatus": "Transcript listed in earnings materials; contents not yet reviewed",
-      "callUrl": "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q4/press-release-webcast"
+      "transcriptStatus": "Issuer transcript capital-expenditure and lease-classification passages reviewed October 4; not a full-call audit",
+      "callUrl": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "lastReviewedAt": "2026-10-04T21:19:37.860Z"
     },
     {
       "id": "ter-8k-0001193125-26-321933",
@@ -139,21 +922,158 @@
       "callUrl": "https://investors.teradyne.com/news-events"
     },
     {
-      "id": "nvda-financing-candidate-20260826",
+      "id": "meta-q2-20260729",
       "segment": "data-centers",
-      "company": "NVIDIA",
-      "publishedDate": "2026-08-26",
-      "firstSeenAt": "2026-09-08T00:18:52Z",
-      "sourceType": "Earnings release",
-      "eventType": "PROJECT_FINANCING",
+      "company": "Meta Platforms",
+      "publishedDate": "2026-07-29",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Meta narrows 2026 capital-expenditure guidance",
+      "fact": "Meta reported Q2 capital expenditures, including principal payments on finance leases, of $31.08 billion. Full-year guidance was narrowed to $130–145 billion from $125–145 billion.",
+      "interpretation": "The lower bound changed; the upper bound did not. Guidance is not completed spending, and its finance-lease definition matters for peer comparisons.",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx",
+      "sourceTitle": "Meta Platforms — 2026-07-29 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://investor.atmeta.com/financials/"
+    },
+    {
+      "id": "arm-dreambig-completion-20260729",
+      "segment": "data-centers",
+      "company": "Arm Holdings",
+      "publishedDate": "2026-07-29",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Form 6-K quarterly report",
+      "eventType": "M&A_TRANSACTION",
       "status": "candidate",
-      "title": "AI infrastructure financing platform announcement",
-      "fact": "NVIDIA's earnings release describes partnerships intended to mobilize third-party capital for AI infrastructure, subject to definitive agreements.",
-      "interpretation": "Candidate financing event. Announced mobilization targets are not completed funding, deployed capital, or NVIDIA capital expenditures.",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
-      "sourceTitle": "NVIDIA Q2 FY2027 earnings release — Data Center highlights",
-      "transcriptStatus": "Candidate requires researcher review",
-      "callUrl": "https://investor.nvidia.com/events-and-presentations"
+      "title": "Arm reports July 1 completion of DreamBig acquisition",
+      "fact": "Arm’s July 29 quarterly 6-K reports completion of the DreamBig acquisition on July 1 for approximately $265 million in cash, subject to adjustments; acquisition accounting was not complete.",
+      "interpretation": "Candidate classification pending human review. The reported consideration is provisional. Do not substitute it for a finalized purchase-price allocation or infer customer deployments.",
+      "url": "https://investors.arm.com/node/8361/html",
+      "sourceTitle": "Arm Holdings — 2026-07-29 — Form 6-K quarterly report",
+      "transcriptStatus": "Issuer-hosted corrected July 29 call transcript selected financial and demand passages reviewed October 4",
+      "callUrl": "https://investors.arm.com/static-files/2ef5e3bf-f276-4a46-a4a2-2aadccd6710b",
+      "eventDate": "2026-07-01"
+    },
+    {
+      "id": "fix-backlog-20260723",
+      "segment": "data-centers",
+      "company": "Comfort Systems USA",
+      "publishedDate": "2026-07-23",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "BACKLOG_INCREASE",
+      "status": "candidate",
+      "title": "Comfort Systems reports higher June backlog",
+      "fact": "Comfort Systems reported June 30 backlog of $14.06 billion, versus $12.45 billion at March 31 and $8.12 billion a year earlier. Same-store June backlog was $13.70 billion.",
+      "interpretation": "Candidate classification pending human review. Total and same-store backlog differ. Backlog is not cash or completed revenue, and the entire balance must not be attributed to data centers.",
+      "url": "https://investors.comfortsystemsusa.com/node/18636",
+      "sourceTitle": "Comfort Systems USA — 2026-07-23 — Issuer earnings release",
+      "transcriptStatus": "July 24 call materials referenced; transcript not verified",
+      "callUrl": "https://investors.comfortsystemsusa.com/node/18636"
+    },
+    {
+      "id": "mbly-q2-20260723",
+      "segment": "robotics",
+      "company": "Mobileye",
+      "publishedDate": "2026-07-23",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Mobileye describes supervised Hamburg robotaxi testing",
+      "fact": "Mobileye’s Q2 release describes MOIA public-road testing in Hamburg with safety drivers.",
+      "interpretation": "Supervised testing is not a driverless commercial launch. Discussions or potential vendor engagements do not establish signed procurement or capital commitments.",
+      "url": "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-second-quarter-2026-results-updates-guidance",
+      "sourceTitle": "Mobileye — 2026-07-23 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://ir.mobileye.com/events/event-details/q2-2026-mobileye-earnings-call"
+    },
+    {
+      "id": "gev-q2-20260722",
+      "segment": "data-centers",
+      "company": "GE Vernova",
+      "publishedDate": "2026-07-22",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "GE Vernova separates gas backlog and slot reservations",
+      "fact": "GE Vernova reported $24.2 billion of Q2 orders and $176 billion of backlog. Gas Power equipment backlog plus slot-reservation agreements totaled 116 GW; data-center Electrification orders exceeded $5 billion year to date.",
+      "interpretation": "Slot reservations are not interchangeable with firm equipment backlog, and gigawatts here are not operating generation capacity. Group orders are not all data-center orders.",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-reports-second-quarter-2026-financial-results-raises-2026-financial",
+      "sourceTitle": "GE Vernova — 2026-07-22 — Issuer earnings release",
+      "transcriptStatus": "Earnings transcript not verified in this continuation",
+      "callUrl": "https://www.gevernova.com/investors"
+    },
+    {
+      "id": "tsmc-capital-budget-20260716",
+      "segment": "data-centers",
+      "company": "TSMC",
+      "publishedDate": "2026-07-16",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer-hosted Q2 earnings transcript",
+      "eventType": "CAPEX_INCREASE",
+      "status": "candidate",
+      "title": "TSMC raises 2026 capital budget to US$60–64 billion",
+      "fact": "In its Q2 call, TSMC raised its 2026 capital budget to US$60–64 billion. Management allocated approximately 70–80% to advanced process technologies, 10% to specialty technologies and 10–20% to advanced packaging, testing, masks and other spending.",
+      "interpretation": "Candidate classification pending human review. This is a planned annual budget, not cash already disbursed or a purchase award to any named equipment supplier.",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf",
+      "sourceTitle": "TSMC — 2026-07-16 — Issuer-hosted Q2 earnings transcript",
+      "transcriptStatus": "Capital-budget passages reviewed October 4; not a full-call audit",
+      "callUrl": "https://investor.tsmc.com/english/quarterly-results/2026/q2"
+    },
+    {
+      "id": "tsmc-arizona-expansion-20260716",
+      "segment": "data-centers",
+      "company": "TSMC",
+      "publishedDate": "2026-07-16",
+      "firstSeenAt": "2026-10-04T21:21:19.989Z",
+      "sourceType": "Issuer-hosted Q2 earnings transcript",
+      "eventType": "FACILITY_EXPANSION",
+      "status": "candidate",
+      "title": "TSMC announces additional US$100 billion Arizona investment",
+      "fact": "In the same Q2 call, TSMC announced an additional US$100 billion Arizona investment for advanced logic and packaging fabs. Management said timing would depend on market conditions.",
+      "interpretation": "Candidate classification pending human review. This multi-year plan is distinct from annual capex guidance; do not add the two figures or treat the announcement as completed spending.",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf",
+      "sourceTitle": "TSMC — 2026-07-16 — Issuer-hosted Q2 earnings transcript",
+      "transcriptStatus": "Capacity-expansion prepared remarks and timing Q&A reviewed October 4; not a full-call audit",
+      "callUrl": "https://investor.tsmc.com/english/quarterly-results/2026/q2"
+    },
+    {
+      "id": "asml-q2-20260715",
+      "segment": "data-centers",
+      "company": "ASML",
+      "publishedDate": "2026-07-15",
+      "firstSeenAt": "2026-10-04T21:19:37.860Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "ASML outlines equipment production-capacity plans",
+      "fact": "ASML said it planned roughly 30% more low-NA EUV and DUV immersion capacity in 2027 relative to 2026, and was investigating another approximately 30% increase in 2028.",
+      "interpretation": "Planned and investigated capacity are distinct from completed facilities, shipped systems or customer cash spending. No project cost is inferred.",
+      "url": "https://investor.asml.com/news-releases/news-release-details/q2-2026-financial-results",
+      "sourceTitle": "ASML — 2026-07-15 — Issuer earnings release",
+      "transcriptStatus": "CEO/CFO video transcript and prepared-remarks listings located; full investor-call transcript not verified",
+      "callUrl": "https://investor.asml.com/quarterly-results"
+    },
+    {
+      "id": "orcl-fy26-q4-20260610",
+      "segment": "data-centers",
+      "company": "Oracle",
+      "publishedDate": "2026-06-10",
+      "firstSeenAt": "2026-09-08T14:01:23.205Z",
+      "sourceType": "Issuer earnings release",
+      "eventType": "EARNINGS_RELEASE",
+      "status": "source_verified",
+      "title": "Oracle FY2026 results: cloud infrastructure and funding disclosures",
+      "fact": "Oracle reported Q4 cloud infrastructure revenue of $5.8 billion and remaining performance obligations of $638 billion. It reported $43 billion of debt and $5 billion of equity financing raised in FY2026, while approximately $40 billion of FY2027 financing was an expectation.",
+      "interpretation": "Historical earnings coverage added September 8. RPO is contracted future revenue, not current revenue or cash received. Completed financing and expected future financing must be tracked separately; no capital-event approval is implied.",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/",
+      "sourceTitle": "Oracle June 10 FY2026 earnings release",
+      "transcriptStatus": "Transcript not reviewed",
+      "callUrl": "https://investor.oracle.com/Home/"
     },
     {
       "id": "franklin-benji-five-year-20260430",
@@ -171,23 +1091,514 @@
       "sourceTitle": "Franklin Templeton / Stellar BENJI anniversary release",
       "transcriptStatus": "No earnings transcript reviewed",
       "callUrl": "https://www.franklintempleton.com/press-releases"
+    }
+  ],
+  "review": {
+    "baselineReviewDate": "2026-09-26",
+    "checkedAt": "2026-10-04T21:21:19.989Z",
+    "complete": false,
+    "scope": "Named issuers in the active data-center and robotics coverage lists; ABB Robotics is covered at ABB group level. Existing tokenized-capital records retained without re-review.",
+    "method": "Primary issuer disclosures, SEC documents and issuer-hosted authorized transcripts or Q&A summaries. Selected passages reviewed, not every page or all filings since the prior check. Historical publication dates are kept separate from discovery dates.",
+    "classificationPolicy": "source_verified means the cited disclosure supports the stated fact; it does not approve a capital-event classification. Newly classified capital events remain candidate pending human review. Guidance, commitments, orders, backlog, cash spending and completed transactions are distinct.",
+    "remainingWork": "Resolve inaccessible or index-only sources; review remaining annual/quarterly filings, subsequent current reports, full transcripts and relevant parent/subsidiary disclosures. A missing update is not evidence of no disclosure.",
+    "previousCheckpoint": {
+      "checkedAt": "2026-10-04T20:38:30.540Z",
+      "coverageNote": "October 4 Pacific partial review: read Tesla's October 2 8-K and furnished earnings exhibit and Equinix's corrected September 2 atNorth completion release (historical backfill). Reviewed Teradyne's release index; inspected ABB investor and Waymo blog pages and searched Equinix and TSMC issuer sources. NVIDIA's requested release index was inaccessible; an alternate page yielded no usable release list. Zoox's journal returned navigation only. No new authorized earnings transcripts were verified. Most issuers and parent disclosures and the full 10-K/10-Q/8-K/20-F/6-K universe remain unchecked; this is not a comprehensive daily scan. Absence of an update is not evidence of no disclosure."
+    }
+  },
+  "issuerCoverage": [
+    {
+      "company": "ABB",
+      "reviewLevel": "index_only",
+      "scope": "Quarterly-results listing inspected; linked Q2 document retrieval failed.",
+      "sources": [
+        "https://global.abb/group/en/investors/quarterly-results"
+      ],
+      "limits": "Q2 document contents, earnings transcript and robotics ownership/order disclosures not verified in this continuation.",
+      "aliases": [
+        "ABB Robotics"
+      ]
     },
     {
-      "id": "blackrock-tokenized-cash-20260803",
-      "segment": "tokenized-capital",
-      "company": "BlackRock",
-      "publishedDate": "2026-08-03",
-      "firstSeenAt": "2026-09-08T00:18:52Z",
-      "sourceType": "Issuer press release",
-      "eventType": "INVESTMENT_COMMITMENT",
-      "status": "source_verified",
-      "title": "BlackRock expands tokenized cash-management products",
-      "fact": "BlackRock announced tokenized money-market products and described token minting, burning, and transfer processes tied to fund records.",
-      "interpretation": "This supports a tokenized-cash product signal. It does not by itself establish secondary-market liquidity, institutional scale, or a completed settlement-network contract.",
-      "url": "https://www.blackrock.com/cash/en-us/press-release-t3",
-      "sourceTitle": "BlackRock Cash Management tokenized products release",
-      "transcriptStatus": "No earnings transcript reviewed",
-      "callUrl": "https://www.blackrock.com/corporate/investor-relations"
+      "company": "Advanced Micro Devices",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 earnings 8-K exhibit financial and Data Center passages.",
+      "sources": [
+        "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000121/q22026991.htm"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Alphabet",
+      "reviewLevel": "unresolved",
+      "scope": "Issuer investor page and targeted source searches did not yield a usable current quarterly document.",
+      "sources": [
+        "https://abc.xyz/investor/"
+      ],
+      "limits": "Current 10-Q, earnings transcript and Waymo parent disclosures remain unresolved."
+    },
+    {
+      "company": "Amazon",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 10-Q cash-capital-expenditure passages; issuer earnings-event listing.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm"
+      ],
+      "limits": "No Zoox-specific capital allocation verified; earnings transcript and all subsequent filings not reviewed."
+    },
+    {
+      "company": "Applied Materials",
+      "reviewLevel": "selected_documents",
+      "scope": "October 1 Besi partnership release and August 13 FY2026 Q3 earnings release.",
+      "sources": [
+        "https://ir.appliedmaterials.com/node/29676/pdf",
+        "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-third-quarter-2026-results"
+      ],
+      "limits": "No quantified partnership funding verified; full earnings transcript and remaining filings not reviewed."
+    },
+    {
+      "company": "Arm Holdings",
+      "reviewLevel": "selected_documents",
+      "scope": "July 29 quarterly 6-K acquisition disclosure and issuer-hosted corrected earnings transcript selected financial/demand passages. September 10 and 18 6-K wrappers also inspected.",
+      "sources": [
+        "https://investors.arm.com/node/8361/html",
+        "https://investors.arm.com/static-files/2ef5e3bf-f276-4a46-a4a2-2aadccd6710b",
+        "https://investors.arm.com/node/8426/html",
+        "https://investors.arm.com/node/8451/html"
+      ],
+      "limits": "September 6-Ks cover AGM results and UK annual-report availability; the underlying annual report and May 20-F were not reviewed in full."
+    },
+    {
+      "company": "ASML",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 earnings release capacity and outlook sections; quarterly-materials listing.",
+      "sources": [
+        "https://investor.asml.com/news-releases/news-release-details/q2-2026-financial-results"
+      ],
+      "limits": "CEO/CFO video-transcript listings are not proof of a reviewed investor-call transcript; annual/current SEC reports not fully reviewed."
+    },
+    {
+      "company": "Boston Dynamics",
+      "reviewLevel": "selected_documents",
+      "scope": "January 5 Atlas announcement read as historical context: committed deployment slots and intended production/deployment schedules.",
+      "sources": [
+        "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/?trk=article-ssr-frontend-pulse_little-text-block"
+      ],
+      "limits": "A scheduled deployment is not proof of completed shipment. Subsequent announcements and Hyundai parent filings remain unchecked."
+    },
+    {
+      "company": "Carrier Global",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release selected summary; order-growth footnote definitions not fully reviewed.",
+      "sources": [
+        "https://ir.carrier.com/news/news-details/2026/Carrier-Reports-Second-Quarter-2026-Results/default.aspx"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Caterpillar",
+      "reviewLevel": "index_only",
+      "scope": "Quarterly-results page inspected; usable current financial document contents not retrieved.",
+      "sources": [
+        "https://investors.caterpillar.com/financials/quarterly-results/"
+      ],
+      "limits": "Current earnings release, 10-Q, call transcript and data-center demand claims not verified."
+    },
+    {
+      "company": "Ciena",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q3 release, customer concentration and outlook passages.",
+      "sources": [
+        "https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Third-Quarter-2026-Financial-Results/default.aspx"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Cisco Systems",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q4 release AI infrastructure orders and revenue.",
+      "sources": [
+        "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Cognex",
+      "reviewLevel": "retrieval_incomplete",
+      "scope": "Q2 release located, but document reading timed out after metadata retrieval.",
+      "sources": [
+        "https://investor.cognex.com/news/news-details/2026/Cognex-Reports-Second-Quarter-2026-Results/default.aspx"
+      ],
+      "limits": "No earnings figures or capital events added from unread contents; SEC filings and transcript remain unchecked."
+    },
+    {
+      "company": "Coherent",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q4 earnings release financial summary.",
+      "sources": [
+        "https://www.coherent.com/news/press-releases/fourth-quarter-and-fiscal-year-2026-results"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Comfort Systems USA",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release backlog and same-store comparison.",
+      "sources": [
+        "https://investors.comfortsystemsusa.com/node/18636"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Cummins",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 10-Q selected Distribution MD&A.",
+      "sources": [
+        "https://investor.cummins.com/sec-filings/all-sec-filings/content/0000026172-26-000029/cmi-20260630.htm"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "DHL",
+      "reviewLevel": "index_only",
+      "scope": "Investor page and H1/Q2 summary inspected; underlying report not reviewed.",
+      "sources": [
+        "https://group.dhl.com/en/investors.html"
+      ],
+      "limits": "No new warehouse robot contract or completed deployment verified; full report and transcript remain unchecked."
+    },
+    {
+      "company": "Eaton",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 issuer release sales and demand summary.",
+      "sources": [
+        "https://www.eaton.com/cr/en-us/company/news-insights/news-releases/2026/eaton-reports-record-second-quarter-2026-results.html"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "EMCOR Group",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release headline financial and RPO summary only.",
+      "sources": [
+        "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-reports-second-quarter-2026-results"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Equinix",
+      "reviewLevel": "prior_review_retained",
+      "scope": "Existing source records retained; no new document-content review in this continuation.",
+      "sources": [
+        "https://investor.equinix.com/news-events/press-releases/detail/1123/cpp-investments-and-equinix-complete-atnorth-acquisition-to"
+      ],
+      "limits": "Earlier item timestamps and transcript statuses still apply; no exhaustive subsequent-filing check."
+    },
+    {
+      "company": "FANUC",
+      "reviewLevel": "selected_documents",
+      "scope": "July 31 quarterly Q&A summary and September 30 Hitachi collaboration release.",
+      "sources": [
+        "https://www.fanuc.co.jp/en/profile/pr/newsrelease/2026/notice20260930.html",
+        "https://www.fanuc.co.jp/en/ir/announce/pdf/2026/qasummary202606_e.pdf"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "GE Vernova",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release orders, backlog, gas slot reservations and data-center Electrification orders.",
+      "sources": [
+        "https://www.gevernova.com/news/press-releases/ge-vernova-reports-second-quarter-2026-financial-results-raises-2026-financial"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Harmonic Drive Systems",
+      "reviewLevel": "index_only",
+      "scope": "IR and consolidated-results libraries inspected; current report contents not obtained.",
+      "sources": [
+        "https://www.hds.co.jp/english/ir/data/",
+        "https://www.hds.co.jp/english/ir/data/consolidatedfinancialresults/"
+      ],
+      "limits": "No current financial figures, customer awards or transcript verified."
+    },
+    {
+      "company": "Hesai",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release robotics versus ADAS lidar shipment growth.",
+      "sources": [
+        "https://investor.hesaitech.com/news-releases/news-release-details/hesai-group-reports-second-quarter-2026-unaudited-financial"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Hubbell",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release selected sections recovered through alternate issuer IR host after main IR access failed.",
+      "sources": [
+        "https://hubbell.gcs-web.com/news-releases/news-release-details/hubbell-reports-second-quarter-2026-results"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Iron Mountain",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release data-center leasing with July activity distinguished.",
+      "sources": [
+        "https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Second-Quarter-2026-Results/default.aspx"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Jacobs Solutions",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q3 release backlog and financial-summary passages.",
+      "sources": [
+        "https://invest.jacobs.com/news/investor-news/news-details/2026/Jacobs-reports-strong-fiscal-third-quarter-2026-results/default.aspx"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Johnson Controls",
+      "reviewLevel": "index_only",
+      "scope": "Quarterly-results page returned a navigation shell; search snippets were not treated as verified financial evidence.",
+      "sources": [
+        "https://investors.johnsoncontrols.com/financials/quarterly-results/default.aspx"
+      ],
+      "limits": "Current earnings release, 10-Q and transcript not verified."
+    },
+    {
+      "company": "KLA",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q4 release financial summary; related 8-K located but not read.",
+      "sources": [
+        "https://ir.kla.com/news-events/press-releases/detail/518/kla-corporation-reports-fiscal-2026-fourth-quarter-and-full"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Lam Research",
+      "reviewLevel": "selected_documents",
+      "scope": "Issuer-linked FY2026 10-K selected MD&A and cash-flow sections, quarterly-materials index and July 29 results release.",
+      "sources": [
+        "https://app.quotemedia.com/data/downloadFiling?cdn=a58384d0433384caef0055a00b1ffe0e&companyName=Lam+Research+Corporation&dateFiled=2026-08-07&formType=10-K&ref=320254932&symbol=LRCX&type=PDF&webmasterId=101533",
+        "https://newsroom.lamresearch.com/2026-07-29-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-June-28,-2026"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Lumentum",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q4 earnings release selected financial summary.",
+      "sources": [
+        "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Marvell Technology",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2027 Q2 earnings 8-K exhibit financial and Data Center passages.",
+      "sources": [
+        "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "maxon",
+      "reviewLevel": "index_only",
+      "scope": "Corporate homepage inspected; annual-report link located but not followed.",
+      "sources": [
+        "https://www.maxongroup.com/en"
+      ],
+      "limits": "No dated capital disclosure or financial report verified; private-company/parent coverage remains incomplete."
+    },
+    {
+      "company": "Meta Platforms",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 earnings-release capital expenditures and guidance; financial-materials page.",
+      "sources": [
+        "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx"
+      ],
+      "limits": "Earnings transcript listed but contents not verified; 10-Q and subsequent current reports not reviewed."
+    },
+    {
+      "company": "Microsoft",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q4 issuer transcript: capital expenditures, finance leases and calendar-year outlook.",
+      "sources": [
+        "https://www.microsoft.com/en-us/Investor/earnings/FY-2026-Q4/press-release-webcast",
+        "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
+      ],
+      "limits": "Selected transcript passages only; annual filing and subsequent current reports not exhaustively reviewed."
+    },
+    {
+      "company": "Mobileye",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release MOIA testing description.",
+      "sources": [
+        "https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-second-quarter-2026-results-updates-guidance"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Nabtesco",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q2 results library and four-page August 5 meeting Q&A summary read: RVmini delivery commentary and absence of numerical next-year targets.",
+      "sources": [
+        "https://www.nabtesco.com/en/about/ir/library/settlement/",
+        "https://www.nabtesco.com/cms/wp-content/uploads/Results_Briefing_QA_for_FY2026_Q2_e.pdf"
+      ],
+      "limits": "Q&A is a summary, not a verbatim transcript; August 5 is the meeting date, not a verified posting date. Results-library correction notices require checking amended tables before financial comparison."
+    },
+    {
+      "company": "Nidec",
+      "reviewLevel": "index_only",
+      "scope": "IR page contained annual/interim materials and amendments; a current quarterly document was not reliably retrieved.",
+      "sources": [
+        "https://www.nidec.com/en/ir/"
+      ],
+      "limits": "Latest financial figures, amended statements and full transcript not reviewed."
+    },
+    {
+      "company": "nVent Electric",
+      "reviewLevel": "notice_only",
+      "scope": "July 31 announcement of Q2 financial-results availability read.",
+      "sources": [
+        "https://investors.nvent.com/press-releases/press-release-details/2026/nVent-Electric-plc-Second-Quarter-2026-Financial-Results-Available-on-Companys-Website/default.aspx"
+      ],
+      "limits": "Availability notice is not a review of the underlying earnings tables, transcript or 8-K."
+    },
+    {
+      "company": "NVIDIA",
+      "reviewLevel": "prior_review_retained",
+      "scope": "Existing source records retained; no new document-content review in this continuation.",
+      "sources": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Expands-AI-Infrastructure-Capacity-in-Partnership-With-Australias-Data-Center-Ecosystem/default.aspx",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx"
+      ],
+      "limits": "Earlier item timestamps and transcript statuses still apply; no exhaustive subsequent-filing check."
+    },
+    {
+      "company": "Oracle",
+      "reviewLevel": "prior_review_retained",
+      "scope": "Existing source records retained; no new document-content review in this continuation.",
+      "sources": [
+        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+        "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/"
+      ],
+      "limits": "Earlier item timestamps and transcript statuses still apply; no exhaustive subsequent-filing check."
+    },
+    {
+      "company": "Powell Industries",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q3 release previously announced data-center award.",
+      "sources": [
+        "https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-third-quarter-fiscal-2026-results"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Qualcomm",
+      "reviewLevel": "index_only",
+      "scope": "Investor overview inspected; earnings-availability notice located in search, not read.",
+      "sources": [
+        "https://investor.qualcomm.com/overview/default.aspx"
+      ],
+      "limits": "Underlying earnings release, SEC filing and transcript not verified; no robotics design win inferred."
+    },
+    {
+      "company": "Quanta Services",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release backlog and RPO; related SEC documents located but not read.",
+      "sources": [
+        "https://investors.quantaservices.com/news-events/press-releases/detail/402/quanta-services-reports-second-quarter-2026-results"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Rockwell Automation",
+      "reviewLevel": "selected_documents",
+      "scope": "FY2026 Q3 release financial and Intelligent Devices summary recovered through alternate issuer page.",
+      "sources": [
+        "https://www.rockwellautomation.com/en-se/company/news/press-releases/Rockwell-Automation-Reports-Third-Quarter-2026-Results.html"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Teradyne",
+      "reviewLevel": "selected_documents",
+      "scope": "SEC archive and August 10 8-K Items 1.01/2.03; historical Q2 earnings exhibit retained.",
+      "sources": [
+        "https://investors.teradyne.com/sec-filings/all-sec-filings/content/0001193125-26-342367/ter-20260807.htm"
+      ],
+      "limits": "Selected documents/passages only; remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "Tesla",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 10-Q capital-expenditure outlook passages reviewed; earlier October 2 8-K/exhibit review retained.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm"
+      ],
+      "limits": "Company-wide spending outlook includes several businesses; no Optimus-only allocation inferred. Full Q2 filing/transcript and all subsequent current reports not reviewed."
+    },
+    {
+      "company": "Trane Technologies",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 release financial summary.",
+      "sources": [
+        "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Reports-Strong-Second-Quarter-Results-Raises-Full-Year-Revenue-and-EPS-Guidance/default.aspx"
+      ],
+      "limits": "Remaining filings and full earnings transcript not reviewed."
+    },
+    {
+      "company": "TSMC",
+      "reviewLevel": "selected_documents",
+      "scope": "Q2 results page and issuer-hosted transcript: annual capital budget, Arizona expansion announcement and timing Q&A.",
+      "sources": [
+        "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf",
+        "https://investor.tsmc.com/english/quarterly-results/2026/q2"
+      ],
+      "limits": "Full transcript and relevant 6-K/20-F filings not comprehensively reviewed."
+    },
+    {
+      "company": "Volvo Cars",
+      "reviewLevel": "index_only",
+      "scope": "Results listing identifies July 17 Q2 materials; linked report not opened.",
+      "sources": [
+        "https://investors.volvocars.com/en/results-and-reports"
+      ],
+      "limits": "No new robot procurement, manufacturing investment or full transcript verified."
+    },
+    {
+      "company": "Waymo",
+      "reviewLevel": "index_only",
+      "scope": "Issuer blog index inspected; no new article contents verified.",
+      "sources": [
+        "https://waymo.com/blog/"
+      ],
+      "limits": "Alphabet current filings, financing and fleet-deployment disclosures remain unresolved."
+    },
+    {
+      "company": "Yaskawa Electric",
+      "reviewLevel": "retrieval_incomplete",
+      "scope": "FY2026 July 10 Q1 materials listing read; Q&A PDF located, contents retrieval timed out.",
+      "sources": [
+        "https://www.yaskawa-global.com/ir/materials/br",
+        "https://www.yaskawa-global.com/wp-content/uploads/2026/07/261Q_QA_EN.pdf"
+      ],
+      "limits": "Q&A metadata is not verified content; financial details, full call and subsequent reporting remain unchecked."
+    },
+    {
+      "company": "Zoox",
+      "reviewLevel": "index_only",
+      "scope": "Journal page returned navigation only. Amazon parent 10-Q spending passages reviewed separately.",
+      "sources": [
+        "https://zoox.com/journal"
+      ],
+      "limits": "Parent company-wide spending is not Zoox-specific funding; robotaxi and manufacturing developments remain unresolved."
     }
   ]
 }

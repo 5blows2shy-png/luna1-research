@@ -63,10 +63,10 @@ const selectedWork = [
     ],
   },
   {
-    number: "04", label: "Capital intelligence platform", title: "SETORA",
+    number: "04", label: "Capital intelligence platform", title: "Capital Flows",
     subtitle: "AI Infrastructure & Capital Flows",
     description: "A source-linked research system organizing AI infrastructure themes, capital events, company coverage, and second-order beneficiaries across compute, networking, power, and related verticals.",
-    href: "/setora", action: "Explore SETORA", status: "Working product",
+    href: "/research/capital-flows", action: "Explore capital flows", status: "Working product",
   },
 ] as const;
 
