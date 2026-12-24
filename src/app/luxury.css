@@ -976,7 +976,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .featured-research-primary p{position:relative;z-index:1;max-width:520px;color:var(--soft-gray);font-size:14px}
 .featured-research-primary b,.featured-research-secondary b{position:relative;z-index:1;display:inline-block;margin-top:26px;padding-bottom:5px;border-bottom:1px solid var(--gold);font:600 9px var(--font-sans);letter-spacing:.13em;text-transform:uppercase;color:var(--ivory)}
 .featured-research-primary:hover,.featured-research-secondary a:hover{background-color:color-mix(in srgb,var(--gold) 5%,var(--panel))}
-.featured-research-secondary{display:grid;grid-template-rows:repeat(3,1fr)}
+.featured-research-secondary{display:grid;grid-template-rows:repeat(2,1fr)}
 .featured-research-secondary a{display:grid;grid-template-columns:150px 1fr auto;align-items:center;gap:20px;padding:24px 30px;border-bottom:1px solid var(--hairline);background:var(--panel);transition:background-color .25s ease}
 .featured-research-secondary a:last-child{border-bottom:0}
 .featured-research-secondary span{font:600 8px/1.5 var(--font-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}

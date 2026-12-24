@@ -492,7 +492,7 @@ export const developmentLogEntries: DevelopmentLogEntry[] = [
     ],
     disclosure:
       "Global Finance is an educational and career-development project. It does not provide personalized investment, tax, legal, or financial advice.",
-    route: "/global-finance",
+    route: null,
     visibility: "Public",
   },
   {

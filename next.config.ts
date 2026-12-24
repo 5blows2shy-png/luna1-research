@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   async redirects() {
     return [
+      { source: "/global-finance/:path*", destination: "/research", permanent: true },
+      { source: "/research/global-finance/:path*", destination: "/research", permanent: true },
       {
         source: "/mistake-journal",
         destination: "/portfolio/mistake-journal",

@@ -15,13 +15,6 @@ const researchPathways = [
   },
   {
     number: "02",
-    title: "Global Finance",
-    href: "/global-finance",
-    purpose:
-      "Cross-border business analysis connecting currencies, trade, infrastructure, and capital allocation.",
-  },
-  {
-    number: "03",
     title: "Portfolio Lab",
     href: "/portfolio",
     purpose:
@@ -35,7 +28,7 @@ export default function Home() {
       <section className="luxury-hero">
         <div className="hero-copy">
           <span className="eyebrow">
-            Independent Investment &amp; Global Finance Research · Shy Lee
+            Independent Investment Research · Shy Lee
           </span>
           <h1>
             Follow the capital.
@@ -45,7 +38,7 @@ export default function Home() {
             Find the opportunity.
           </h1>
           <p>
-            Independent investment and global finance research across public
+            Independent investment research across public
             companies, capital flows, valuation, and structural themes.
             {" "}{professionalPositioning}
           </p>
@@ -60,7 +53,7 @@ export default function Home() {
           <div className="hero-proof">
             <span>Companies</span>
             <span>Capital flows</span>
-            <span>Global finance</span>
+            <span>Valuation</span>
           </div>
         </div>
         <PrismSignature />
@@ -76,7 +69,7 @@ export default function Home() {
           <h2>Research built from evidence, not noise.</h2>
           <p>
             A focused selection of company work, capital-flow research, and
-            global-finance analysis. Every item keeps its sources, status, and
+            portfolio analysis. Every item keeps its sources, status, and
             limitations visible.
           </p>
         </div>

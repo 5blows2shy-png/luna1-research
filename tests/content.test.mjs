@@ -450,7 +450,6 @@ test("quiet-luxury tokens and permanent navigation are centralized", () => {
   for (const label of [
     "Home",
     "Equity Research",
-    "Global Finance",
     "Portfolio Lab",
     "Professional Resume",
     "Applied Projects",
@@ -462,6 +461,7 @@ test("quiet-luxury tokens and permanent navigation are centralized", () => {
     );
   assert.match(data, /label: "Professional Resume"[^\n]*\n\s*\{ label: "Applied Projects"/);
   for (const retired of [
+    "Global Finance",
     "Valuation Lab",
     "Contact",
     "Deal Lab",

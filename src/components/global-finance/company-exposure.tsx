@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {
   globalExposureByTicker,
   type GlobalExposure,
@@ -95,9 +94,6 @@ export function CompanyExposure({
         fields have not been verified; no currency exposure is inferred from
         geography.
       </p>
-      <Link className="text-link" href="/global-finance/treasury">
-        Explore a separate illustrative FX scenario →
-      </Link>
     </section>
   );
 }

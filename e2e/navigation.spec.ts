@@ -145,7 +145,6 @@ test("desktop and mobile navigation expose only the permanent product scope", as
   for (const label of [
     "Home",
     "Equity Research",
-    "Global Finance",
     "Portfolio Lab",
     "Professional Profile",
     "Development Log",
@@ -154,6 +153,7 @@ test("desktop and mobile navigation expose only the permanent product scope", as
       navigation.getByRole("link", { name: new RegExp(`${label}$`) }),
     ).toBeVisible();
   for (const retired of [
+    "Global Finance",
     "Valuation Lab",
     "Contact",
     "Deal Lab",

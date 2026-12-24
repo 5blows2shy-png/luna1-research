@@ -14,11 +14,11 @@ export function Footer() {
             <LunaMark />
             <span className="brand-lockup">
               <b>LUNA1 RESEARCH</b>
-              <small>Independent investment &amp; global finance research</small>
+              <small>Independent investment research</small>
             </span>
           </Link>
           <p>
-            Independent investment and global finance research by Shy Lee.
+            Independent investment research by Shy Lee.
           </p>
         </div>
         <div>
@@ -26,7 +26,6 @@ export function Footer() {
           <p>
             <Link href="/research">Equity Research</Link>
             <Link href="/research/capital-flows">Capital Flows</Link>
-            <Link href="/global-finance">Global Finance</Link>
             <Link href="/valuation-models">Models</Link>
           </p>
         </div>

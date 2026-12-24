@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Luna1 Research — Independent investment and global finance research";
+  "Luna1 Research — Independent investment research";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -59,7 +59,7 @@ export default function OpenGraphImage() {
                 marginBottom: "24px",
               }}
             >
-              Independent investment &amp; global finance research
+              Independent investment research
             </div>
             <div
               style={{
