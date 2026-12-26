@@ -69,19 +69,20 @@ export function DevelopmentLogFilter({
         <span aria-live="polite">{filtered.length} entries</span>
       </div>
       <div className="development-timeline">
-        {filtered.map((entry, index) => (
+        {filtered.map((entry) => (
           <article key={entry.id} className="development-entry">
-            <div className="development-marker">
-              <span>{String(index + 1).padStart(2, "0")}</span>
-              <i />
-            </div>
             <div className="development-copy">
+              <details className="development-directory-entry">
+              <summary>
+                <span aria-hidden="true">◇</span>
+                <div><h2>{entry.title}</h2><small>{entry.category} · {formatResearchDate(entry.date)}</small></div>
+                <span aria-hidden="true">›</span>
+              </summary>
               <header>
                 <div>
                   <span className="eyebrow">
                     {entry.phase} · {entry.category}
                   </span>
-                  <h2>{entry.title}</h2>
                 </div>
                 <div className="development-meta">
                   <time>{formatResearchDate(entry.date)}</time>
@@ -217,6 +218,7 @@ export function DevelopmentLogFilter({
                   )}
                 </div>
               )}
+              </details>
             </div>
           </article>
         ))}

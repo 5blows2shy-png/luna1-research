@@ -29,3 +29,16 @@
 .directory section>div{grid-template-columns:1fr;gap:0}
 .directory section a{border-top:0}
 }
+/* Keep the directory's existing layout while respecting the selected theme. */
+:global(html[data-theme="dark"] body):has(.directory) main{background:var(--bg-main)}
+:global(html[data-theme="dark"]) .directory{color:var(--text-primary)}
+:global(html[data-theme="dark"]) .directory span{color:var(--text-secondary)}
+:global(html[data-theme="dark"]) .directory header a,
+:global(html[data-theme="dark"]) .directory svg,
+:global(html[data-theme="dark"]) .directory small{color:var(--accent-blue)}
+:global(html[data-theme="dark"]) .directory ul,
+:global(html[data-theme="dark"]) .directory li>a,
+:global(html[data-theme="dark"]) .directory li>div,
+:global(html[data-theme="dark"]) .directory section a{border-color:var(--line)}
+:global(html[data-theme="dark"]) .directory li a:hover,
+:global(html[data-theme="dark"]) .directory section a:hover{background:var(--surface)}

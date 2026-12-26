@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import {
   ResearchDisclaimer,
   ResearchSectionNav,
-  ThemeCard,
 } from "@/components/research-ui";
-import { PageHeader, SectionHeading } from "@/components/site";
 import { investmentThemes } from "@/lib/research-content";
+import styles from "@/components/applied-finance/project.module.css";
+import directory from "@/app/simple-home.module.css";
 
 export const metadata: Metadata = {
   title: "Investment Themes",
@@ -15,28 +16,17 @@ export const metadata: Metadata = {
 
 export default function InvestmentThemesPage() {
   return (
-    <>
-      <PageHeader
-        kicker="Research · Themes"
-        title="Start with the value chain, then test the company."
-        description="Thematic research maps infrastructure, bottlenecks, beneficiaries, and failure modes without turning a broad narrative into a security recommendation."
-      />
-      <section>
-        <ResearchSectionNav />
-        <SectionHeading
-          eyebrow="Theme library"
-          title="Five areas under structured review"
-          copy="Each page records the thesis, value chain, potential beneficiaries, risks, and the questions that still need evidence."
-        />
-        <div className="research-hub-grid">
-          {investmentThemes.map((theme) => (
-            <ThemeCard key={theme.slug} theme={theme} />
-          ))}
-        </div>
+    <article className={styles.page}>
+      <header><h1>Investment Themes</h1><p>Value chains, risks and questions under review.</p></header>
+      <ResearchSectionNav />
+      <section className={directory.directory} aria-label="Investment themes">
+        <ul>{investmentThemes.map((theme) => <li key={theme.slug}>
+          <Link href={`/research/themes/${theme.slug}`}>
+            <span aria-hidden="true">◇</span><span><strong>{theme.title}</strong><small>{theme.summary}</small></span><span aria-hidden="true">→</span>
+          </Link>
+        </li>)}</ul>
       </section>
-      <section className="research-disclaimer-section">
-        <ResearchDisclaimer />
-      </section>
-    </>
+      <ResearchDisclaimer />
+    </article>
   );
 }

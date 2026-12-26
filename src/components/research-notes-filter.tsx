@@ -66,14 +66,13 @@ export function ResearchNotesFilter({ notes }: { notes: ResearchNote[] }) {
       <div className="research-note-list">
         {filtered.map((note) => (
           <article key={note.slug}>
-            <div>
-              <span className="eyebrow">
-                {note.category}
-                {note.ticker ? ` · ${note.ticker}` : ""}
-              </span>
-              <h2>{note.title}</h2>
+            <details className="research-note-entry">
+              <summary>
+                <span aria-hidden="true">◇</span>
+                <div><h2>{note.title}</h2><small>{note.category}{note.ticker ? ` · ${note.ticker}` : ""}</small></div>
+                <span aria-hidden="true">›</span>
+              </summary>
               <p>{note.summary}</p>
-            </div>
             <div className="note-meta">
               <span className="research-status research-status--draft">
                 {note.status}
@@ -86,6 +85,7 @@ export function ResearchNotesFilter({ notes }: { notes: ResearchNote[] }) {
                 </Link>
               )}
             </div>
+            </details>
           </article>
         ))}
       </div>

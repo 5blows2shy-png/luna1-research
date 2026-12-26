@@ -258,11 +258,12 @@ test("watchlist matches the approved research records", () => {
     );
 });
 
-test("homepage uses the restrained prism without restoring the removed price arrow", () => {
+test("homepage offers a concise research directory", () => {
   const home = fs.readFileSync("src/app/page.tsx", "utf8");
-  const prism = fs.readFileSync("src/components/luxury.tsx", "utf8");
-  assert.match(home, /PrismSignature/);
-  assert.match(prism, /MARKET PRICE/);
+  assert.match(home, /Explore the work/);
+  assert.match(home, /href: "\/research"/);
+  assert.match(home, /href="\/recruiter"/);
+  for (const section of ["Quantitative Research", "Financial Data Analytics", "Infrastructure & Data Center Finance", "Cloud FinOps", "Applied Projects", "Development Journal"]) assert.ok(home.includes(section));
   assert.ok(!home.includes("PRICE <b>→<\/b>"));
 });
 
@@ -276,7 +277,6 @@ test("Luna1 research overview is shared across the primary profile surfaces", ()
   assert.match(overview, /Financial Modeling & Analytics/);
   assert.match(overview, /Cloud Economics/);
   for (const path of [
-    "src/app/page.tsx",
     "src/app/about/page.tsx",
     "src/app/recruiter/page.tsx",
   ]) {

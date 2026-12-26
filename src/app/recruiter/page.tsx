@@ -207,7 +207,7 @@ export default function RecruiterView() {
     </section>
 
     <nav className={styles.sectionNav} aria-label="Professional profile sections">
-      <a href="#profile">01 Profile</a><a href="#experience">02 Experience</a><a href="#professional-case-studies">03 Case studies</a><a href="#applied-finance-projects">Work samples</a><a href="#selected-work">04 Selected work</a><a href="#capabilities">05 Capabilities</a><a href="#investment-experience">06 Investment experience</a><a href="#alignment">07 Career alignment</a>
+      <a href="#profile">Profile</a><a href="#experience">Experience</a><a href="#professional-case-studies">Case studies</a><a href="#applied-finance-projects">Work samples</a><a href="#selected-work">Selected work</a><a href="#capabilities">Capabilities</a><a href="#investment-experience">Investment experience</a><a href="#alignment">Career alignment</a>
     </nav>
 
     <SectionDisclosure id="profile" number="01" title="Candidate snapshot">

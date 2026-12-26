@@ -1,117 +1,32 @@
 import Link from "next/link";
-import { PrismSignature } from "@/components/luxury";
-import { Luna1ResearchOverview } from "@/components/luna1-research-overview";
-import {
-  professionalPositioning,
-} from "@/lib/professional-profile";
+import Image from "next/image";
+import styles from "./simple-home.module.css";
+import { professionalPositioning } from "@/lib/professional-profile";
 
-const researchPathways = [
-  {
-    number: "01",
-    title: "Equity Research",
-    href: "/research",
-    purpose:
-      "Source-aware company and industry work that moves from a research question to a documented conclusion.",
-  },
-  {
-    number: "02",
-    title: "Portfolio Lab",
-    href: "/portfolio",
-    purpose:
-      "A decision record centered on thesis quality, valuation, risk, position role, and what changed after purchase.",
-  },
+const destinations = [
+  { title: "Equity Research", description: "Company analysis, investment theses and sources.", href: "/research" },
+  { title: "Quantitative Research", description: "Research questions and analytical methods in development.", href: "/research/quantitative" },
+  { title: "Financial Data Analytics", description: "Reporting, modeling and analytical work samples.", href: "/research/financial-data-analytics" },
+  { title: "Infrastructure & Data Center Finance", description: "Investment cases, power economics and capital flows.", href: "/recruiter/projects/lee-data-center" },
+  { title: "Cloud FinOps", description: "Explore cloud cost allocation and infrastructure economics.", href: "/cloudspend" },
+  { title: "Applied Projects", description: "Interactive financial models and applied analysis.", href: "/applied-projects" },
+  { title: "Development Journal", description: "A record of platform work and ongoing projects.", href: "/development-log" },
+  { title: "About", description: "Background and research approach.", href: "/about" },
 ] as const;
 
 export default function Home() {
-  return (
-    <>
-      <section className="luxury-hero classic-home-hero">
-        <div className="hero-copy">
-          <span className="eyebrow">
-            Independent Investment Research · Shy Lee
-          </span>
-          <h1>
-            Follow the capital.
-            <br />
-            <em>Understand the business.</em>
-            <br />
-            Find the opportunity.
-          </h1>
-          <p>
-            Independent investment research across public
-            companies, capital flows, valuation, and structural themes.
-            {" "}{professionalPositioning}
-          </p>
-          <div className="button-row">
-            <Link className="button primary" href="/research">
-              Explore Research <span>→</span>
-            </Link>
-            <Link className="button" href="/research/capital-flows">
-              View Capital Flows <span>→</span>
-            </Link>
-          </div>
-          <div className="hero-proof">
-            <span>Companies</span>
-            <span>Capital flows</span>
-            <span>Valuation</span>
-          </div>
-        </div>
-        <PrismSignature />
-      </section>
-
-      <section>
-        <Luna1ResearchOverview />
-      </section>
-
-      <section>
-        <div className="section-heading">
-          <span className="eyebrow">01 · Featured research</span>
-          <h2>Research built from evidence, not noise.</h2>
-          <p>
-            A focused selection of company work, capital-flow research, and
-            portfolio analysis. Every item keeps its sources, status, and
-            limitations visible.
-          </p>
-        </div>
-        <div className="featured-research">
-          <Link className="featured-research-primary" href="/research/capital-flows">
-            <span className="eyebrow">Featured · AI infrastructure</span>
-            <h3>Follow the capital: from compute to power.</h3>
-            <p>
-              A structured view of demand, bottlenecks, and the companies
-              positioned along the infrastructure value chain.
-            </p>
-            <b>View Capital Flows →</b>
-          </Link>
-          <div className="featured-research-secondary">
-            {researchPathways.map((pillar) => (
-              <Link href={pillar.href} key={pillar.title}>
-                <span>{pillar.number} · {pillar.title}</span>
-                <p>{pillar.purpose}</p>
-                <b>Open research →</b>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="contact-proof">
-        <span className="eyebrow">Professional Contact</span>
-        <h2>Looking for an analyst who can connect operations to value?</h2>
-        <p>
-          Review the recruiter brief, research samples, valuation process, and
-          decision record, then use the secure contact form to start a
-          conversation.
-        </p>
-        <div className="button-row">
-          <Link className="button primary" href="/recruiter">
-            Open Professional Profile <span>→</span>
-          </Link>
-          <Link className="button" href="/contact">
-            Request a connection <span>↗</span>
-          </Link>
-        </div>
-      </section>
-    </>
-  );
+  return <div className={styles.home}>
+    <section className={styles.introduction}>
+      <Image src="/brand/luna1-prism.svg" width={48} height={48} alt="" className={styles.emblem} />
+      <h1>LUNA1 RESEARCH</h1>
+      <p className={styles.subtitle}>Independent Financial &amp; Technology Research</p>
+      <p>{professionalPositioning}</p>
+      <Link className={styles.profileLink} href="/recruiter">View professional profile →</Link>
+    </section>
+    <section className={styles.directory} aria-labelledby="directory-title">
+      <h2 id="directory-title">Explore the work</h2>
+      <ul>{destinations.map(item => <li key={item.href}><Link href={item.href}><span aria-hidden="true">◇</span><span><strong>{item.title}</strong><small>{item.description}</small></span><span aria-hidden="true">→</span></Link></li>)}</ul>
+    </section>
+    <section className={styles.note}><Link href="/research/capital-flows">Capital Flows</Link><span aria-hidden="true"> · </span><Link href="/portfolio">Portfolio &amp; Decision Reviews</Link><span aria-hidden="true"> · </span><Link href="/contact">Contact</Link><p>Educational research and independent projects. Sources and limitations are identified within each work sample.</p></section>
+  </div>;
 }

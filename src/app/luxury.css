@@ -1,4 +1,8 @@
 /* Luna1 quiet-luxury design system */
+/* Shared category headers follow the Projects page's width and type scale. */
+main > section.page-header{width:min(1220px,calc(100% - 48px));padding:85px 0 40px!important}
+main > section.page-header h1{font:500 clamp(42px,6vw,80px)/1.05 var(--font-serif);letter-spacing:0}
+@media(max-width:520px){main > section.page-header{width:calc(100% - 30px);padding-top:55px!important}}
 /* The home page uses a restrained editorial masthead; research and tools
    retain their existing layouts and remain accessible through their routes. */
 .luxury-hero.classic-home-hero{display:block;min-height:0;max-width:var(--content);padding-block:90px 76px!important}
@@ -1019,3 +1023,22 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* Compact paired links for the research landing page. */
 .research-card-actions{display:flex;flex-wrap:wrap;gap:18px;margin-top:auto}.research-card-actions .editorial-link{margin-top:0}
+/* The journal keeps detailed entries available without making its index a long scroll. */
+.development-timeline .development-entry{display:block;border-bottom:1px solid var(--line);padding:0}
+.development-timeline .development-copy{padding:0}
+.development-directory-entry>summary{display:grid;grid-template-columns:26px 1fr auto;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:20px 12px;color:var(--accent-blue)}
+.development-directory-entry>summary::-webkit-details-marker{display:none}
+.development-directory-entry>summary h2{font:500 1.125rem var(--font-sans);letter-spacing:-.025em;color:var(--text-primary);margin:0}
+.development-directory-entry>summary small{display:block;color:var(--text-secondary);margin-top:4px}
+.development-directory-entry>summary:focus-visible{outline:3px solid var(--accent-blue);outline-offset:3px}
+.development-directory-entry[open]>summary>span:last-child{transform:rotate(90deg)}
+.development-directory-entry>header,.development-directory-entry>.development-summary,.development-directory-entry>dl,.development-directory-entry>.development-detail,.development-directory-entry>.development-extension{margin-inline:12px}
+.research-note-list article{display:block;padding:0;border-bottom:1px solid var(--line)}
+.research-note-entry>summary{display:grid;grid-template-columns:26px 1fr auto;align-items:center;gap:16px;list-style:none;cursor:pointer;padding:20px 12px;color:var(--accent-blue)}
+.research-note-entry>summary::-webkit-details-marker{display:none}
+.research-note-entry>summary h2{font:500 1.125rem var(--font-sans);letter-spacing:-.025em;color:var(--text-primary);margin:0}
+.research-note-entry>summary small{display:block;color:var(--text-secondary);margin-top:4px}
+.research-note-entry>summary:focus-visible{outline:3px solid var(--accent-blue);outline-offset:3px}
+.research-note-entry[open]>summary>span:last-child{transform:rotate(90deg)}
+.research-note-entry>p,.research-note-entry>.note-meta{margin:0 12px 18px}
+.research-note-entry>.note-meta{align-items:flex-start;text-align:left}

@@ -166,7 +166,7 @@ test("desktop and mobile navigation expose only the permanent product scope", as
       navigation.getByRole("link", { name: retired, exact: true }),
     ).toHaveCount(0);
   await expect(
-    page.locator('a.button.primary[href="/research"]'),
+    page.getByRole("region", { name: "Explore the work" }).locator('a[href="/research"]'),
   ).toBeVisible();
 });
 
@@ -175,15 +175,13 @@ test("equity research is available from the public navigation", async ({
 }) => {
   await page.goto("/research");
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-  await expect(
-    page.getByRole("heading", { name: "Evidence at the company level" }),
-  ).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Equity Research", level: 1 })).toBeVisible();
   await expect(page.locator('main a[href="/research/capital-flows"]').first()).toBeVisible();
   await expect(
-    page.getByRole("link", { name: "Open Capital Flows" }),
+    page.getByRole("link", { name: /Capital Flows.*Trace investment/ }),
   ).toBeVisible();
   await expect(
-    page.getByRole("link", { name: "Open company research" }),
+    page.getByRole("link", { name: /Company research.*Business evidence/ }),
   ).toBeVisible();
   await page.goto("/research/capital-flows");
   await expect(
@@ -214,7 +212,9 @@ test("research hub exposes structured routes and transparent placeholders", asyn
     ),
   ).toBeVisible();
   await page.goto("/research/themes");
-  await expect(page.getByRole("link", { name: "View theme" })).toHaveCount(5);
+  const themeLinks = page.getByRole("region", { name: "Investment themes" }).locator('a[href^="/research/themes/"]');
+  await expect(themeLinks).toHaveCount(5);
+  await expect(themeLinks.first()).toHaveAttribute("href", "/research/themes/ai-data-center-buildout");
   await expect(page.getByRole("link", { name: "Reading Library" })).toHaveCount(
     0,
   );
@@ -249,6 +249,7 @@ test("research note and development log filters work", async ({ page }) => {
   ).toBeVisible();
   await expect(page.getByText("5 notes")).toHaveCount(0);
   await tickerFilter.selectOption("GLW");
+  await page.getByRole("heading", { name: /GLW: mapping optical-connectivity demand/ }).click();
   await expect(
     page.getByRole("link", { name: "Download PDF" }),
   ).toHaveAttribute("href", "/reports/GLW-Luna1-Analyst-Journal.pdf");
@@ -267,9 +268,11 @@ test("research note and development log filters work", async ({ page }) => {
   ).toBeVisible();
   await expect(page.getByText("1 entries")).toBeVisible();
   await page.goto("/analyst-journal");
+  await page.getByRole("heading", { name: /GLW: mapping optical-connectivity demand/ }).click();
   await expect(
     page.locator('a[href="/reports/GLW-Luna1-Analyst-Journal.pdf"]'),
   ).toBeVisible();
+  await page.getByRole("heading", { name: "Questions for Project Economics" }).click();
   await expect(
     page.locator('a[href="/reports/BE-Luna1-Analyst-Journal.pdf"]'),
   ).toBeVisible();
@@ -605,15 +608,15 @@ test("recruiter view retains profile and downloads", async ({ page }) => {
   await expect(page.getByRole("link", { name: /LinkedIn/i })).toBeVisible();
 });
 
-test("reduced motion disables the prism sweep", async ({ page }) => {
+test("reduced motion disables market ticker animation", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
-  await expect(page.locator(".prism-signature")).toBeVisible();
+  await expect(page.locator(".market-pulse-track")).toBeVisible();
   await expect
     .poll(() =>
       page
-        .locator(".prism-signature")
-        .evaluate((element) => getComputedStyle(element, "::after").display),
+        .locator(".market-pulse-track")
+        .evaluate((element) => getComputedStyle(element).animationName),
     )
     .toBe("none");
 });
