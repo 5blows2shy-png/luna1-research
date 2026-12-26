@@ -42,3 +42,38 @@
 :global(html[data-theme="dark"]) .directory section a{border-color:var(--line)}
 :global(html[data-theme="dark"]) .directory li a:hover,
 :global(html[data-theme="dark"]) .directory section a:hover{background:var(--surface)}
+
+.aegis{--rule:#d8dcd9;--wash:#f2efe7;--ink:#735528;border-bottom:1px solid var(--rule);scroll-margin-top:90px}
+:global(html[data-theme="dark"]) .aegis{--rule:var(--line);--wash:var(--surface);--ink:var(--accent-blue)}
+.aegis summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:26px 1fr auto auto 18px;align-items:center;gap:16px;padding:20px 12px}
+.aegis summary::-webkit-details-marker{display:none}
+.aegis summary:hover,.aegis[open] summary{background:var(--wash)}
+.aegis summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.aegis[open] summary svg:last-child{transform:rotate(180deg)}
+.aegis summary span{font-size:.875rem}
+.overview{padding:28px 12px 36px 54px;line-height:1.65}
+.overview .category{font-size:.9rem;color:var(--ink);font-weight:550}
+.overview h2{max-width:38ch;font-size:clamp(1.9rem,3.4vw,2.6rem);margin:16px 0;line-height:1.1}
+.overview p{max-width:80ch;margin:12px 0}
+.overview a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.overview h3,.overview figcaption{font-size:1.05rem;font-weight:600;margin:0 0 12px}
+.overview figure{margin:30px 0;padding:24px 0;border-block:1px solid var(--rule)}
+.overview ol{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.overview ol li{position:relative;padding:14px;background:var(--wash);border-top:2px solid var(--ink)}
+.overview ol strong,.overview ol span{display:block;font-size:.9rem}
+.overview ol span{margin-top:5px}
+.overview ol svg{position:absolute;right:-24px;top:calc(50% - 9px)}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:26px}
+.columns ul{margin:0;padding-left:20px;border:0;list-style:disc}
+.columns li{margin-bottom:5px}
+.columns li::marker{color:var(--ink)}
+.columns p{font-size:.925rem}
+@media(max-width:940px){
+ .aegis summary{grid-template-columns:22px 1fr 18px;gap:6px 12px;padding:16px 0}
+ .aegis summary strong,.aegis summary span,.aegis summary small{grid-column:2;justify-self:start}
+ .aegis summary svg:first-child{grid-row:1;align-self:start}
+ .aegis summary svg:last-child{grid-area:1/3}
+ .overview{padding:22px 0}
+ .columns,.overview ol{grid-template-columns:1fr}
+ .overview ol svg{top:auto;bottom:-25px;right:calc(50% - 9px);transform:rotate(90deg)}
+}
