@@ -3,3 +3,7 @@
 .workspace table th{background:#22292c;color:#f1ede4}
 
 .workspace table tbody tr:hover td{background:#2b3336;color:#f1ede4}
+
+/* In the light theme these panels sit on the page surface, not a dark card. */
+:global(html[data-theme="light"]) .assumptions,
+:global(html[data-theme="light"]) .verdict{background:transparent;color:var(--text-primary);border-color:var(--line)}

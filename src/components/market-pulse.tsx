@@ -36,7 +36,7 @@ function QuoteContent({ quote, regularMarketClosed }: { quote: MarketPulseQuote;
 
 export function MarketPulse() {
   const path = usePathname();
-  if (path.startsWith("/applied-projects") || path === "/cloudspend" ||
+  if (path === "/recruiter" || path.startsWith("/applied-projects") || path === "/cloudspend" ||
       path.startsWith("/recruiter/projects/") || path.startsWith("/recruiter/case-studies/") ||
       path === "/recruiter/research-challenge") return null;
   return <MarketPulseStrip />;

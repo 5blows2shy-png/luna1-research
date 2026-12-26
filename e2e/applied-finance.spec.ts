@@ -17,11 +17,11 @@ test("model waits for interactivity before accepting an initial edit", async ({ 
 });
 
 test("three professional case studies connect profile, narrative and evidence", async ({ page, request }) => {
-  await page.goto("/recruiter");
+  await page.goto("/recruiter/archive");
   const cases = page.locator("#professional-case-studies");
   await expect(cases.getByRole("link", { name: /Read case study:/ })).toHaveCount(3);
   for (const category of ["Financial operations", "Infrastructure operations", "Investment research"]) {
-    await page.goto("/recruiter#professional-case-studies");
+    await page.goto("/recruiter/archive#professional-case-studies");
     await cases.getByRole("link", { name: `Read case study: ${category}`, exact: true }).click();
     await expect(page.locator("article > header")).toContainText(category);
     await expect(page.getByRole("heading", { level: 1 })).toHaveCount(1);
@@ -41,7 +41,7 @@ test("three professional case studies connect profile, narrative and evidence", 
 });
 
 test("profile links to completed projects without duplicate FP&A placeholders", async ({ page }) => {
-  await page.goto("/recruiter");
+  await page.goto("/recruiter/archive");
   const section = page.locator("#applied-finance-projects");
   await expect(section.getByRole("heading", { name: "Applied Finance Projects", exact: true })).toBeVisible();
   await expect(section.getByText("Completed", { exact: true })).toHaveCount(1);

@@ -3,7 +3,7 @@ export function RecruiterActions() {
     <div className="recruiter-actions" aria-label="Recruiter downloads">
       <a
         className="button primary"
-        href="/downloads/shy-lee-resume.pdf"
+        href="/downloads/shy-lee-resume-github.pdf"
         download
       >
         Download Profile <span aria-hidden="true">↓</span>

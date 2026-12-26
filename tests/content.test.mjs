@@ -142,7 +142,7 @@ test("resume reflects the current investment-focused source document", () => {
 });
 
 test("recruiter AIF evidence links to sanitized analytical work samples", () => {
-  const recruiter = fs.readFileSync("src/app/recruiter/page.tsx", "utf8");
+  const recruiter = fs.readFileSync("src/app/recruiter/archive/page.tsx", "utf8");
   for (const sample of [
     ["COST Qualitative Investment Memo", "public/downloads/shy-lee-costco-qualitative-investment-memo.pdf"],
     ["Casey’s Operations & Supply Chain Analysis", "public/downloads/shy-lee-caseys-operations-supply-chain-analysis.pdf"],
@@ -278,7 +278,7 @@ test("Luna1 research overview is shared across the primary profile surfaces", ()
   assert.match(overview, /Cloud Economics/);
   for (const path of [
     "src/app/about/page.tsx",
-    "src/app/recruiter/page.tsx",
+    "src/app/recruiter/archive/page.tsx",
   ]) {
     const source = fs.readFileSync(path, "utf8");
     assert.match(source, /Luna1ResearchOverview/);
@@ -362,7 +362,7 @@ test("temporarily hidden navigation pages remain available", () => {
 
 test("resume powers a dedicated recruiter view with privacy-safe downloads", () => {
   const source = fs.readFileSync("src/app/resume/page.tsx", "utf8");
-  const recruiter = fs.readFileSync("src/app/recruiter/page.tsx", "utf8");
+  const recruiter = fs.readFileSync("src/app/recruiter/archive/page.tsx", "utf8");
   const actions = fs.readFileSync(
     "src/components/recruiter-actions.tsx",
     "utf8",

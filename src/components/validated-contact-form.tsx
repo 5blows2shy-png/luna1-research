@@ -11,7 +11,7 @@ type ContactPayload = {
   website: string;
 };
 
-export function ValidatedContactForm() {
+export function ValidatedContactForm({ defaultSubject = "", messageLabel = "Message", submitLabel = "Request connection" }: { defaultSubject?: string; messageLabel?: string; submitLabel?: string } = {}) {
   const formRef = useRef<HTMLFormElement>(null);
   const [complete, setComplete] = useState(false);
   const [serverError, setServerError] = useState("");
@@ -105,7 +105,7 @@ export function ValidatedContactForm() {
         </label>
         <label>
           Subject
-          <input name="subject" minLength={3} maxLength={120} required />
+          <input name="subject" defaultValue={defaultSubject} minLength={3} maxLength={120} required />
         </label>
       </div>
       <div className="contact-honeypot" aria-hidden="true">
@@ -120,7 +120,7 @@ export function ValidatedContactForm() {
         </label>
       </div>
       <label>
-        Message
+        {messageLabel}
         <textarea
           name="message"
           minLength={20}
@@ -140,7 +140,7 @@ export function ValidatedContactForm() {
         type="submit"
         aria-busy={isSubmitting}
       >
-        {isSubmitting ? "Sending…" : "Request connection"}
+        {isSubmitting ? "Sending…" : submitLabel}
         <span>↗</span>
       </button>
       <p className="form-note">

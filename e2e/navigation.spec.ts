@@ -599,11 +599,11 @@ test("contact form and endpoint validate", async ({ page, request }) => {
 test("recruiter view retains profile and downloads", async ({ page }) => {
   test.setTimeout(60_000);
   await page.goto("/recruiter");
-  await expect(page.getByRole("heading", { name: "Shy Lee", level: 1 })).toBeVisible();
-  await expect(page.getByText("Finance Analyst", { exact: false }).first()).toBeVisible();
-  await expect(page.getByRole("link", { name: /Download resume/i }).first())
-    .toHaveAttribute("href", "/downloads/shy-lee-resume.pdf");
-  await expect(page.getByRole("link", { name: /View selected work/i })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Shyheim Lee", level: 1 })).toBeVisible();
+  await expect(page.getByText("Finance. Infrastructure. Data.")).toBeVisible();
+  await expect(page.getByRole("link", { name: /Download r[ée]sum[ée]/i }).first())
+    .toHaveAttribute("href", "/downloads/shy-lee-resume-github.pdf");
+  await expect(page.getByRole("heading", { name: "Selected work" })).toBeVisible();
   await expect(page.getByRole("link", { name: "Contact", exact: true })).toBeVisible();
   await expect(page.getByRole("link", { name: /LinkedIn/i })).toBeVisible();
 });
