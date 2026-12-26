@@ -39,6 +39,8 @@ Never prefix service-role, Resend, Sentry, or admin secrets with `NEXT_PUBLIC_`.
 - `docs/` - editing, deployment, and integration guides
 - `public/` - social preview and downloadable resume
 
+Project portfolio documentation, live-demo conventions, source links, and release workflow are in [`docs/projects/README.md`](docs/projects/README.md).
+
 All seeded securities, scores, prices, allocations, and model outputs are illustrative placeholders. Luna1 Research does not provide personalized investment advice or brokerage trading.
 
 ## Vercel deployment
