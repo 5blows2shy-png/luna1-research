@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { useMarketPulse } from "@/hooks/use-market-pulse";
 import { useMarketSession } from "@/hooks/use-market-session";
@@ -34,6 +35,14 @@ function QuoteContent({ quote, regularMarketClosed }: { quote: MarketPulseQuote;
 }
 
 export function MarketPulse() {
+  const path = usePathname();
+  if (path.startsWith("/applied-projects") || path === "/cloudspend" ||
+      path.startsWith("/recruiter/projects/") || path.startsWith("/recruiter/case-studies/") ||
+      path === "/recruiter/research-challenge") return null;
+  return <MarketPulseStrip />;
+}
+
+function MarketPulseStrip() {
   const [paused, setPaused] = useState(false);
   const viewport = useRef<HTMLDivElement>(null);
   const market = useMarketPulse(paused);

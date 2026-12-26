@@ -22,7 +22,7 @@ const routes = [
   "/portfolio",
   "/portfolio/mistake-journal",
   "/portfolio/positions/krys",
-  "/recruiter", "/applied-projects", "/applied-projects/hiring-manager-guide",
+  "/recruiter", "/applied-projects", "/applied-projects/hiring-manager-guide", "/applied-projects/clean-energy",
   "/recruiter/projects/lee-data-center",
   "/recruiter/research-challenge",
   developmentHref,

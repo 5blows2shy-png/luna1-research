@@ -21,7 +21,7 @@ export default async function FinanceProjectPage({ params }: { params: Promise<{
   if (!project) notFound();
   const dataCenter = slug === "data-center-investment-model";
   return <article className={styles.page}>
-    <Link href="/recruiter#applied-finance-projects">← Professional Profile / Applied Finance Projects</Link>
+    <Link href="/applied-projects">← Projects</Link>
     <header><div className={styles.brandHeading}><ProjectBrand /><p className={styles.meta}>Project {project.number} · {project.category}</p></div><h1>{project.title}</h1><ProjectStatusLabel status={project.status} /><p>{project.summary}</p></header>
     <nav aria-label="Project workflow"><ol className={styles.workflow}>{[["Project", "overview"], ["Business question", "question"], ["Assumptions / data", "assumptions"], ["Analysis", "analysis"], ["Model / dashboard", "model"], ["Key findings", "findings"], ["What this demonstrates", "skills"], ["Evidence", "evidence"]].map(([label, id]) => <li key={id}><a href={`#${id}`}>{label}</a></li>)}</ol></nav>
     <ProjectSection id="overview" title="Project overview"><p>{dataCenter ? "An interactive infrastructure and project-finance work sample connects operating economics, sources & uses, debt amortization, CFADS, DSCR, and investor returns. An eight-screen recruiting mode uses the same model inputs. The completed work sample includes a downloadable Excel model and an eight-page PDF presentation." : "A completed management reporting work sample connects a fictional financial dataset to budget, forecast, cash, and fund analysis. Explore the interactive dashboard and download the supporting Excel workbook and PDF case study."}</p></ProjectSection>

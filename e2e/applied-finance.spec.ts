@@ -146,8 +146,8 @@ test("flagship and Research Challenge are additive, honest and responsive", asyn
   await page.goto('/recruiter');
   await expect(page.locator('a[href="/recruiter/projects/lee-data-center"]').first()).toBeVisible();
   await page.goto('/recruiter/research-challenge');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('CFA Institute Research Challenge');
-  await expect(page.locator('#company-research')).toContainText('WD-40 Company · NASDAQ: WDFC');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('WD-40 Company');
+  await expect(page.locator('#company-research')).toContainText('NASDAQ: WDFC');
   await expect(page.locator('article > header')).toContainText('Equity Research Team Member — Company & Strategic Analysis');
   await expect(page.locator('article > header')).toContainText('Oct 2026 – Present');
   await expect(page.locator('#overview')).toContainText('corporate governance, ESG considerations, and business risks');
@@ -244,14 +244,14 @@ test('Lee listed-site model connects financing, sensitivities and Power BI',asyn
 
 test('Applied Projects is adjacent to the resume and connects the listed site case',async({page})=>{
  await page.goto('/applied-projects');await expect(page.getByRole('heading',{name:'Projects',exact:true})).toBeVisible();
- const leeCard=page.locator('article').filter({has:page.getByRole('heading',{level:3,name:'Project Genesis — Site Investment Case',exact:true})}).last();
+ const leeCard=page.getByRole('link',{name:'Project Genesis',exact:true});
  await expect(leeCard).not.toContainText('WD-40');
- await page.getByRole('link',{name:'Explore WD-40 research →',exact:true}).click();
+ await page.getByRole('link',{name:'WD-40 Company',exact:true}).click();
  await expect(page).toHaveURL(/research-challenge$/);
  await expect(page.locator('main')).not.toContainText('Project Genesis');
- await page.getByRole('link',{name:'← Applied Projects',exact:true}).click();
+ await page.getByRole('link',{name:'← Projects',exact:true}).click();
  // Shared navigation source drives desktop and mobile menus.
- await page.getByRole('link',{name:'Explore Project Genesis →',exact:true}).click();
+ await page.getByRole('link',{name:'Project Genesis',exact:true}).click();
  await expect(page).toHaveURL(/lee-data-center$/);
  if(await page.getByRole('button',{name:'Open navigation menu',exact:true}).isVisible()){
   await page.getByRole('button',{name:'Open navigation menu',exact:true}).click();

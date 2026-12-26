@@ -18,7 +18,7 @@ export default async function ProfessionalCaseStudyPage({ params }: { params: Pr
   const study = professionalCaseStudies.find(study => study.slug === slug);
   if (!study) notFound();
   return <article className={styles.page}>
-    <Link href="/recruiter#professional-case-studies">← Professional Profile / Case studies</Link>
+    <Link href="/applied-projects#professional-case-studies">← Case studies</Link>
     <header>
       <div className={styles.brandHeading}><ProjectBrand /><p className={styles.meta}>Case {study.number} · {study.category}</p></div>
       <h1>{study.title}</h1><p>{study.summary}</p>

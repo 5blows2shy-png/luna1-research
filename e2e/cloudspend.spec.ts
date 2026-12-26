@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 test('CloudSpend connects financial and operational workflows on desktop and mobile', async ({ page }) => {
   const errors: string[] = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto('/applied-projects');
-  await page.getByRole('link', { name: 'Launch Luna1 CloudSpend', exact: true }).click();
+  await page.getByRole('link', { name: 'Luna1 CloudSpend', exact: true }).click();
   await expect(page.getByRole('heading', { name: 'Every resource. Every dollar.' })).toBeVisible();
   const nav = page.getByRole('navigation', { name: 'CloudSpend views' });
   await page.getByRole('combobox', { name: 'Cloud provider', exact: true }).selectOption('AWS');

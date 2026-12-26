@@ -120,7 +120,7 @@ export function Navbar() {
     };
   }, [open]);
 
-  const projectPage = path.startsWith("/recruiter/projects/") || path.startsWith("/recruiter/case-studies/") || path === "/recruiter/research-challenge";
+  const projectPage = path === "/cloudspend" || path.startsWith("/applied-projects/") || path.startsWith("/recruiter/projects/") || path.startsWith("/recruiter/case-studies/") || path === "/recruiter/research-challenge";
   const active = (href: string) =>
     projectPage ? href === "/applied-projects" : path === href ||
     (href === "/portfolio-dashboard" && path === "/portfolios") ||
